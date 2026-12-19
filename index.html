@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="작두 직설 사주 · 매운맛 풀리포트 — 2027 정미년, 듣기 싫은 말도 해주는 진짜 사주. 카카오톡 오픈채팅으로 신청.">
+<meta name="theme-color" content="#0c0908">
+<title>🔥 작두 직설 사주 · 매운맛 풀리포트</title>
+<style>
+  :root{
+    --ink:#0c0908;
+    --ink-2:#15100d;
+    --panel:#1c1511;
+    --gold:#d9b45b;
+    --gold-2:#f2d48a;
+    --vermilion:#e11d48;
+    --vermilion-2:#b91c3a;
+    --paper:#f6ecd9;
+    --muted:#b9a98f;
+    --line:rgba(217,180,91,.28);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1200px 600px at 50% -10%, rgba(225,29,72,.22), transparent 60%),
+      radial-gradient(900px 500px at 50% 110%, rgba(217,180,91,.10), transparent 60%),
+      var(--ink);
+    color:var(--paper);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  a{color:inherit}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0 6px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+  .brand .mark{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--vermilion),#7f1024);
+    box-shadow:0 0 0 1px rgba(242,212,138,.45) inset,0 6px 18px rgba(225,29,72,.35);
+    font-size:18px;
+  }
+  .brand small{display:block;font-weight:600;color:var(--muted);font-size:11px;letter-spacing:.14em}
+  .top-cta{
+    font-size:13px;font-weight:700;text-decoration:none;color:var(--gold-2);
+    border:1px solid var(--line);border-radius:999px;padding:8px 14px;white-space:nowrap;
+    background:rgba(217,180,91,.06);
+  }
+  .hero{padding:44px 0 26px;text-align:center}
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--gold);
+    border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:rgba(217,180,91,.06);
+  }
+  h1{
+    font-family:"Nanum Myeongjo","Batang","AppleMyungjo",Georgia,serif;
+    font-size:clamp(30px,7.4vw,46px);
+    line-height:1.22;letter-spacing:-.02em;margin:18px 0 12px;font-weight:800;
+    background:linear-gradient(180deg,#fff6e2 0%,var(--gold-2) 55%,var(--gold) 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  h1 .fire{-webkit-text-fill-color:initial;color:initial;background:none}
+  .lead{color:#e7d9bf;font-size:clamp(15px,4vw,17px);max-width:560px;margin:0 auto}
+  .lead b{color:var(--gold-2)}
+  .cta-row{display:flex;flex-direction:column;align-items:center;gap:10px;margin:28px 0 8px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;max-width:420px;padding:18px 22px;border-radius:16px;
+    font-size:18px;font-weight:800;letter-spacing:-.01em;text-decoration:none;
+    color:#fff8e8;
+    background:linear-gradient(180deg,var(--vermilion) 0%,var(--vermilion-2) 100%);
+    box-shadow:0 10px 28px rgba(225,29,72,.38),0 0 0 1px rgba(242,212,138,.35) inset;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn:hover{box-shadow:0 14px 34px rgba(225,29,72,.5),0 0 0 1px rgba(242,212,138,.55) inset}
+  .btn .arrow{font-size:20px}
+  .cta-hint{font-size:12.5px;color:var(--muted)}
+  .cta-hint b{color:var(--gold-2);font-weight:700}
+
+  section{padding:26px 0}
+  h2{
+    font-family:"Nanum Myeongjo","Batang",Georgia,serif;
+    font-size:22px;letter-spacing:-.01em;margin:0 0 16px;color:var(--gold-2);
+    display:flex;align-items:center;gap:10px;
+  }
+  h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .cards{display:grid;gap:12px}
+  .card{
+    background:linear-gradient(180deg,rgba(28,21,17,.96),rgba(18,13,10,.96));
+    border:1px solid var(--line);border-radius:16px;padding:18px 18px;
+    box-shadow:0 8px 24px rgba(0,0,0,.35);
+  }
+  .card .ic{font-size:22px;line-height:1}
+  .card h3{margin:8px 0 6px;font-size:17px;color:#fff3dd;letter-spacing:-.01em}
+  .card p{margin:0;color:#d8c8ae;font-size:14.5px}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:step}
+  .steps li{
+    counter-increment:step;position:relative;padding:16px 16px 16px 58px;
+    background:rgba(28,21,17,.9);border:1px solid var(--line);border-radius:16px;
+  }
+  .steps li::before{
+    content:counter(step);position:absolute;left:16px;top:16px;
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    font-weight:800;font-size:15px;color:#1b0d07;
+    background:linear-gradient(180deg,var(--gold-2),var(--gold));
+    box-shadow:0 0 0 3px rgba(217,180,91,.15);
+  }
+  .steps b{color:#fff3dd}
+  .checklist{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:4px;color:#d8c8ae;font-size:14px}
+  .checklist li::before{content:"· ";color:var(--gold)}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:6px 0}
+  .final{padding:30px 0 36px;text-align:center}
+  .final .note{font-size:12.5px;color:var(--muted);margin-top:14px}
+  footer{
+    border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:12.5px;text-align:center;
+  }
+  footer .seal{color:var(--gold);letter-spacing:.2em;font-size:11px;margin-bottom:6px}
+  @media (min-width:640px){
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .cards .card{padding:20px 18px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <span class="mark" aria-hidden="true">🔪</span>
+      <span>작두 직설 사주<small>JIKSEOL SAJU</small></span>
+    </div>
+    <a class="top-cta" href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">카톡 신청 →</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">2027 정미년 풀리포트</span>
+      <h1><span class="fire">🔥</span> 작두 직설 사주<br>· 매운맛 풀리포트</h1>
+      <p class="lead">
+        듣기 싫은 말도 서슴지 않는 <b>진짜 사주</b>.<br>
+        2027 정미년, 한 해의 흐름을 <b>칼같이</b> 잘라 드립니다.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">
+          <span>카톡 오픈채팅으로 신청하기</span><span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="cta-hint">버튼을 누르면 카카오톡 오픈채팅방이 열립니다 · <b>무료 입장</b></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="why">
+      <h2 id="why">이런 리포트예요</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="ic" aria-hidden="true">🌶️</div>
+          <h3>매운맛 직설</h3>
+          <p>예쁜 말로 덮지 않습니다. 좋은 건 좋게, 아닌 건 아닌 채로 짚어 드려요.</p>
+        </div>
+        <div class="card">
+          <div class="ic" aria-hidden="true">📜</div>
+          <h3>2027 정미년 맞춤</h3>
+          <p>태어난 사주를 기준으로 2027년 한 해의 시기별 흐름과 조심할 달을 짚어 드립니다.</p>
+        </div>
+        <div class="card">
+          <div class="ic" aria-hidden="true">📱</div>
+          <h3>폰에서 바로 보는 웹 리포트</h3>
+          <p>앱 설치도, 파일 다운로드도 필요 없어요. 링크만 누르면 그대로 열리는 카드형 풀리포트.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how">
+      <h2 id="how">신청 방법</h2>
+      <ol class="steps">
+        <li>
+          <b>카톡 오픈채팅 입장</b><br>
+          아래 버튼으로 오픈채팅방에 들어오시면 됩니다.
+        </li>
+        <li>
+          <b>아래 정보만 한 번에 보내주세요</b>
+          <ul class="checklist">
+            <li>이름 (또는 불러드릴 호칭)</li>
+            <li>생년월일 — 양력 / 음력 표시</li>
+            <li>태어난 시간 (모르시면 '모름'이라고 적어주세요)</li>
+            <li>성별</li>
+            <li>요즘 제일 궁금한 고민 한 줄</li>
+          </ul>
+        </li>
+        <li>
+          <b>손님 전용 링크로 리포트 받기</b><br>
+          작성이 끝나면 그분만 열 수 있는 전용 링크를 카톡으로 보내드립니다.
+        </li>
+      </ol>
+    </section>
+
+    <section class="final">
+      <a class="btn" href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">
+        <span>🔥 지금 카톡으로 신청하기</span><span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <p class="note">모든 리포트는 신청하신 분께만 따로 보내드립니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="seal">작 두 직 설 사 주</div>
+    <div>© 2026 작두 직설 사주 · 문의는 카카오톡 오픈채팅으로</div>
+  </footer>
+</div>
+</body>
+</html>
