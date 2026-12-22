@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>어머님 2027년(내년) 총운 풀이</title>
+<style>
+:root {
+  --bg: #f7f0e2;
+  --paper: #fffdf8;
+  --ink: #23314b;
+  --ink-2: #4a5870;
+  --muted: #7c8797;
+  --line: #e6d8c0;
+  --blue: #24507c;
+  --blue-soft: #eaf2f9;
+  --gold: #9c6b18;
+  --gold-soft: #fbf2dc;
+  --green: #2f6b4f;
+  --green-soft: #e9f4ee;
+  --warn: #a8482f;
+  --warn-soft: #fbeee7;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: linear-gradient(180deg, #fbf6ea 0%, #f5eddd 100%);
+  color: var(--ink);
+  font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Pretendard', sans-serif;
+  font-size: 18px;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  padding-bottom: 40px;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 16px 14px 28px; }
+
+/* 표지 */
+.hero {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 6px solid var(--blue);
+  border-radius: 20px;
+  padding: 22px 18px 20px;
+  box-shadow: 0 8px 26px rgba(74, 88, 112, 0.08);
+}
+.hero-top { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.badge {
+  display: inline-flex; align-items: center; padding: 4px 12px; border-radius: 999px;
+  background: var(--blue); color: #fff; font-size: 14px; font-weight: 800; letter-spacing: 0.01em;
+}
+.badge-soft { background: var(--gold-soft); color: var(--gold); border: 1px solid #e7cf9e; }
+.hero h1 {
+  margin: 0 0 12px; font-size: clamp(25px, 6.4vw, 36px); line-height: 1.36;
+  font-weight: 800; letter-spacing: -0.02em; color: #1e3a5c;
+}
+.hero-lead { margin: 0; font-size: 17px; color: var(--ink-2); }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.hero-meta span {
+  padding: 4px 12px; border-radius: 10px; font-size: 14px; font-weight: 700;
+  background: var(--blue-soft); color: var(--blue); border: 1px solid #cfe0ef;
+}
+.hero-note {
+  margin: 14px 0 0; padding: 10px 12px; font-size: 15px; line-height: 1.75; color: var(--ink-2);
+  background: var(--gold-soft); border-left: 4px solid #d9b56c; border-radius: 0 10px 10px 0;
+}
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.jump a {
+  flex: 1 1 auto; text-align: center; text-decoration: none; padding: 10px 12px;
+  border-radius: 12px; border: 1px solid var(--line); background: #fff;
+  color: var(--blue); font-weight: 800; font-size: 15px;
+}
+.jump a:active { background: var(--blue-soft); }
+
+/* 카드 */
+.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 20px;
+  padding: 20px 18px; margin-top: 16px; box-shadow: 0 8px 26px rgba(74, 88, 112, 0.06);
+}
+.card-title { margin: 0 0 12px; font-size: 22px; font-weight: 800; color: #1e3a5c; }
+.sum-box {
+  margin: 18px 0 4px; padding: 14px 15px 12px; border-radius: 16px;
+  background: #fff; border: 1px solid var(--line);
+}
+.sum-row {
+  display: grid; grid-template-columns: 132px 1fr; gap: 10px; align-items: start;
+  padding: 10px 0; border-top: 1px solid var(--line); font-size: 16.5px; line-height: 1.7;
+}
+.sum-row:first-of-type { border-top: 0; }
+.sum-key { font-weight: 800; color: var(--blue); }
+.sum-val { color: var(--ink); }
+
+/* 장 머리 */
+.chapter { scroll-margin-top: 12px; }
+.ch-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ch-num {
+  flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--blue); color: #fff; font-size: 17px; font-weight: 800;
+}
+.ch-title { margin: 0; font-size: clamp(22px, 5.4vw, 28px); line-height: 1.38; font-weight: 800; color: #1e3a5c; letter-spacing: -0.01em; }
+.p { margin: 0 0 14px; font-size: 18.5px; line-height: 1.92; color: var(--ink); }
+.p:last-child { margin-bottom: 0; }
+.p b, .item b, .m-body b { color: #153a63; }
+.lead { font-weight: 700; color: var(--ink-2); }
+.sub-title {
+  margin: 22px 0 8px; font-size: 20.5px; line-height: 1.45; font-weight: 800;
+  color: #1e3a5c; padding-left: 10px; border-left: 5px solid var(--blue);
+}
+.sum-box .sub-title { margin-top: 0; }
+.sub-title + .p { margin-top: 0; }
+
+/* 박스 */
+.note { border-radius: 16px; padding: 14px 15px; margin: 16px 0 0; }
+.note-title { display: block; font-size: 17px; font-weight: 800; margin-bottom: 8px; }
+.note.gold { background: var(--gold-soft); border: 1px solid #e7cf9e; }
+.note.gold .note-title { color: var(--gold); }
+.note.blue { background: var(--blue-soft); border: 1px solid #cfe0ef; }
+.note.blue .note-title { color: var(--blue); }
+.note.green { background: var(--green-soft); border: 1px solid #c4dfd0; }
+.note.green .note-title { color: var(--green); }
+.item { margin: 0 0 10px; font-size: 17px; line-height: 1.82; }
+.item:last-child { margin-bottom: 0; }
+.num { font-weight: 800; color: var(--gold); margin-right: 4px; }
+
+/* 답변 상자 */
+.answer-box {
+  margin: 16px 0 12px; padding: 16px 16px 15px; border-radius: 18px;
+  background: linear-gradient(180deg, #eef5fb 0%, #f8fbfe 100%);
+  border: 1.5px solid #bcd4e8; border-left: 7px solid var(--blue);
+}
+.q-badge {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  background: var(--blue); color: #fff; font-size: 13px; font-weight: 800; margin-bottom: 6px;
+}
+.answer-title { margin: 0 0 8px; font-size: 21px; font-weight: 800; color: #1e3a5c; line-height: 1.4; }
+.answer-line { margin: 0 0 10px; font-size: 20px; line-height: 1.6; font-weight: 800; color: #173f6b; }
+.answer-desc { margin: 0 0 8px; font-size: 16.5px; line-height: 1.85; color: var(--ink-2); }
+.answer-desc:last-child { margin-bottom: 0; }
+
+/* 순서 안내 */
+.timeline { margin: 12px 0 0; display: grid; gap: 10px; }
+.step {
+  display: grid; grid-template-columns: 138px 1fr; gap: 10px;
+  background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 11px 12px;
+}
+.step.good { border-left: 5px solid var(--green); }
+.step.care { border-left: 5px solid #d59a3f; background: #fffaf0; }
+.step-when { font-size: 15px; font-weight: 800; color: #1e3a5c; line-height: 1.5; }
+.step-when small { font-weight: 600; color: var(--muted); font-size: 13px; }
+.step-body { font-size: 16.5px; line-height: 1.78; color: var(--ink); }
+.copy-quote {
+  display: block; margin-top: 8px; padding: 9px 11px; border-radius: 10px;
+  background: var(--blue-soft); color: #1f446c; font-size: 15.5px; line-height: 1.7;
+}
+.warn-line {
+  margin: 12px 0 0; padding: 10px 12px; border-radius: 12px;
+  background: var(--warn-soft); border: 1px solid #efc9ba; color: var(--warn);
+  font-size: 16px; font-weight: 700; line-height: 1.7;
+}
+
+/* 상·하반기 */
+.half-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 14px; }
+@media (min-width: 620px) { .half-grid { grid-template-columns: 1fr 1fr; } }
+.half-box { background: var(--blue-soft); border: 1px solid #cfe0ef; border-radius: 14px; padding: 12px 13px; }
+.half-title { display: block; font-size: 16px; font-weight: 800; color: var(--blue); margin-bottom: 4px; }
+.half-box p { margin: 0; font-size: 16.5px; line-height: 1.8; }
+.half-box p b { color: #153a63; }
+
+/* 월별 카드 */
+.month-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.month-card {
+  border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 12px 14px;
+}
+.month-card.m-good { border-left: 5px solid var(--green); }
+.month-card.m-best { border-left: 5px solid #1f5a40; background: #f4fbf7; border-color: #a9d2b9; }
+.month-card.m-care { border-left: 5px solid #d59a3f; background: #fffaf0; }
+.month-card.m-plain { border-left: 5px solid #cfc7b4; }
+.m-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.m-name { font-size: 19px; font-weight: 800; color: #1e3a5c; }
+.m-tag { padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 800; }
+.t-good { background: var(--green-soft); color: var(--green); border: 1px solid #c4dfd0; }
+.t-best { background: #dcefe4; color: #1f5a40; border: 1px solid #a9d2b9; }
+.t-care { background: var(--warn-soft); color: var(--warn); border: 1px solid #efc9ba; }
+.t-plain { background: #f1efe9; color: #6d7480; border: 1px solid #e2ddd2; }
+.m-body { margin: 0; font-size: 17px; line-height: 1.85; color: var(--ink); }
+
+/* 행운 타일 */
+.luck-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 2px; }
+@media (max-width: 480px) { .luck-grid { grid-template-columns: 1fr; } }
+.luck-tile { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.luck-key { display: block; font-size: 13.5px; font-weight: 800; color: var(--blue); margin-bottom: 2px; }
+.luck-val { font-size: 16.5px; font-weight: 700; color: var(--ink); line-height: 1.55; }
+
+/* 마무리 */
+.closing {
+  margin-top: 16px; padding: 20px 18px; border-radius: 20px;
+  background: linear-gradient(180deg, #eaf2f9 0%, #fffdf8 100%);
+  border: 1.5px solid #bcd4e8;
+}
+.closing p { margin: 0 0 10px; font-size: 17.5px; line-height: 1.9; }
+.closing p:last-child { margin-bottom: 0; }
+.closing b { color: #153a63; }
+.disclaimer { margin: 18px 4px 0; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.65; }
+.recheck-line { margin: 0 0 10px; font-size: 17px; line-height: 1.8; }
+.recheck-line:last-child { margin-bottom: 0; }
+.recheck-num {
+  display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px;
+  border-radius: 50%; background: var(--blue); color: #fff; font-size: 14px; font-weight: 800; margin-right: 4px;
+}
+.to-top {
+  position: fixed; right: 14px; bottom: calc(16px + env(safe-area-inset-bottom));
+  padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--paper); color: var(--blue); font-size: 15px; font-weight: 800;
+  box-shadow: 0 6px 18px rgba(74, 88, 112, 0.18); cursor: pointer; z-index: 45;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+}
+.to-top.show { opacity: 1; pointer-events: auto; }
+
+@media (max-width: 480px) {
+  body { font-size: 18px; }
+  .step { grid-template-columns: 1fr; gap: 4px; }
+  .step-when { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .sum-row { grid-template-columns: 118px 1fr; font-size: 16px; }
+  .sub-title { font-size: 19.5px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+      <div class="hero-top">
+        <span class="badge">2027년(내년) 총운 풀이</span>
+        <span class="badge badge-soft">큰 글씨 · 쉬운 말</span>
+      </div>
+      <h1>어머님,<br>2027년(내년) 총운 풀이</h1>
+      <p class="hero-lead">어려운 말은 하나도 쓰지 않았습니다. 내년 한 해 어머님께 꼭 필요한 것만 골라, 큰 글씨로 정성껏 적었어요.</p>
+      <div class="hero-meta">
+        <span>음력 1956년 10월 12일생</span>
+        <span>여성</span>
+        <span>태어난 시간 모름</span>
+      </div>
+      <p class="hero-note">2027년은 <b>붉은 양의 해</b>입니다. 태어나신 시간은 몰라서 해·달·날로 계산했어요. 궁금해하신 건강·재물·좋은 인연부터 풀어드릴게요.</p>
+      <nav class="jump" aria-label="바로가기">
+        <a href="#ch1">내년 총운</a>
+        <a href="#ch2">건강·재물·인연</a>
+        <a href="#ch3">월별 운세</a>
+        <a href="#ch4">건강·비책</a>
+        <a href="#ch5">타고난 성품</a>
+      </nav>
+    </header>
+
+  <section class="card chapter" id="ch1">
+        <div class="ch-head">
+          <span class="ch-num">1</span>
+          <h2 class="ch-title">2027년(내년) 총운 한눈에 보기</h2>
+        </div>
+        <p class="lead">2027년은 어머님께 <b>“얼음 밑에 갇혀 있던 나무에 봄볕이 드는 해”</b>입니다.</p>
+        <p class="p">지난 몇 해는 속으로 힘만 모으고 겉으로 드러나지 않아 답답하셨지요. 내년에는 따뜻한 불기운이 들어와 얼었던 땅이 풀리고, 애써오신 것이 사람과 돈으로 돌아옵니다.</p>
+        <div class="sum-box">
+          <h3 class="sub-title">한눈에 보기</h3>
+          <div class="sum-row"><span class="sum-key">전체 총운</span><span class="sum-val">얼음 밑 나무에 봄볕이 드는 해 · 2~6월에 움직이고 1·3·10~12월은 쉬어가기</span></div>
+          <div class="sum-row"><span class="sum-key">건강운</span><span class="sum-val">몸을 따뜻하게 데우면 편한 해 · 무릎·허리·관절·기관지·눈 조심</span></div>
+          <div class="sum-row"><span class="sum-key">재물·돈운</span><span class="sum-val">기쁨과 손재주가 돈이 되는 해 · 수입 30%는 따로 묶기</span></div>
+          <div class="sum-row"><span class="sum-key">좋은 인연운</span><span class="sum-val">4월과 6월에 사람의 문이 열림 · 밝고 표현이 분명한 분</span></div>
+          <div class="sum-row"><span class="sum-key">가족·사람운</span><span class="sum-val">반가운 소식과 연락이 오는 해 · 부탁은 한 박자 두고 대답</span></div>
+        </div>
+        <h3 class="sub-title">하나. 전체 총운 — 얼음이 녹고 봄이 오는 해</h3>
+        <p class="p">2027년의 가장 큰 변화는 <b>추위가 풀린다</b>는 것입니다. 어머님은 얼음 밑에서 봄을 기다리던 나무 같은 분이에요. 조용해 보여도 속으로 힘을 비축하고 계셨지요. 내년에는 따뜻한 불기운이 얼음을 녹여, 오래 참고 견뎌온 일이 인정받고 제값을 합니다.</p>
+        <p class="p">한마디로 <b>“기다리던 봄이 왔으니 3~6월에 문을 여는 해”</b>입니다. 2월부터 움직이시고 4월과 6월에 사람을 만나고 일을 시작하시면 소득이 있습니다. 1·3·10~12월은 큰 결정을 미루고 몸을 돌보세요.</p>
+        <h3 class="sub-title">둘. 건강운 — 몸을 따뜻하게, 밝은 곳에 있는 해</h3>
+        <p class="p">겨울 나무에게 가장 필요한 것은 봄볕입니다. 내년에는 따뜻한 기운이 들어와 몸이 푸는 해이니 지난겨울보다 수월해집니다. 다만 찬 기운이 많아 <b>무릎·허리·관절, 기관지, 눈, 손발 냉증</b>이 먼저 신호를 보내기 쉬워요. 아침 햇볕을 15분 쬐고 따뜻한 음식을 드세요.</p>
+        <p class="p">11~12월에는 생각이 많아지고 잠이 얕아지기 쉽습니다. 밤늦게 걱정을 붙잡지 말고 해 질 무렵 20분 가볍게 걸으세요.</p>
+        <h3 class="sub-title">셋. 재물·돈운 — 기쁨과 손재주가 돈이 되는 해</h3>
+        <p class="p">내년에는 <b>돈이 들어오는 창고가 열리는 해</b>입니다. 어머님이 좋아하시는 일, 손재주, 사람을 편하게 해 주시는 마음이 그대로 돈이 됩니다. 작은 장사나 사람을 상대하는 일이 잘 맞고, 미뤄 둔 보증금·받을 돈도 움직입니다.</p>
+        <p class="p">다만 들어오는 만큼 나가기도 쉬워요. <b>통장 하나로 모으고 수입의 30%는 따로 묶어 두세요.</b> 아는 사람 보증, 큰돈을 빌려주는 일, 높은 이자를 주겠다는 말은 거절하세요. 3월과 10월에는 말다툼과 서류 문제도 조심하세요.</p>
+        <h3 class="sub-title">넷. 좋은 인연운 — 배우자 자리에 사람을 끄는 기운이 있어요</h3>
+        <p class="p">어머님은 사람을 끄는 기운이 <b>배우자 자리</b>에 타고나셨어요. 그래서 나이가 들어도 호감 가는 분이 가까이에 나타납니다. 내년에는 <b>4월(귀인·인덕)</b>과 <b>6월(사람·인연)</b>에 그 문이 열리고, 밝고 표현이 분명한 분이 잘 맞아요.</p>
+        <p class="p">다만 문은 가만히 있으면 열리지 않아요. 사람이 모이는 자리에서 먼저 웃고 먼저 말을 거세요. “애인”보다 먼저 <b>함께 밥 먹고 걷고 이야기하는 동반자</b>로 가까워지는 흐름이에요.</p>
+        <h3 class="sub-title">다섯. 가족·사람운 — 좋은 사람이 모이는 해</h3>
+        <p class="p">내년에는 사람과 가족의 기운이 어머님 편에 붙어요. 손주와 자식의 기쁜 소식이 들리고, 오래된 친구에게서 반가운 연락이 옵니다. 다만 부탁을 다 들어주시다 속으로 삭이시니, <b>“확인해보고 알려줄게”</b>로 한 박자 두세요.</p>
+        <p class="p">웃는 얼굴로 “내 편”을 자처하며 가족과 거리를 두게 하는 사람은 조심하세요. 좋은 사람은 어머님이 싫은 말을 해도 곁에 남습니다.</p>
+      </section>
+
+      <section class="card chapter" id="ch2">
+        <div class="ch-head">
+          <span class="ch-num">2</span>
+          <h2 class="ch-title">가장 궁금하신 세 가지 — 건강 · 재물 · 좋은 인연</h2>
+        </div>
+        <p class="lead">내년에 가장 궁금해하신 세 가지를 풀어드립니다. 음력 1956년 10월 12일(양력 1956년 11월 14일)생, 태어난 시간은 모르는 상태라 해·달·날로 계산했어요. 붉은 양의 해인 내년에는 얼었던 것이 풀리고 사람의 문이 열립니다.</p>
+        <div class="answer-box">
+          <span class="q-badge">질문 1</span>
+          <h3 class="answer-title">2027년, 몸은 어디를 제일 조심해야 할까요?</h3>
+          <p class="answer-line">무릎·허리·관절과 기관지, 눈입니다.<br>따뜻하게 데우면 한 해가 편해집니다.</p>
+          <p class="answer-desc">어머님은 겨울 얼음 밑에 뿌리 박은 나무처럼 찬 기운이 많고, 기관지와 폐를 먼저 조심해야 해요. 계단 오를 때 무릎이 시리고, 새벽 기침과 눈의 침침함도 신호입니다. 손발이 찬 것도 같은 이유예요.</p>
+          <p class="answer-desc">걱정 마세요. 내년에는 불기운이 얼음을 녹여 몸이 수월해집니다. 다만 11~12월 찬 기운이 세질 때를 조심하세요.</p>
+        </div>
+        <div class="timeline">
+          <div class="step good">
+            <div class="step-when">2월 ~ 4월</div>
+            <div class="step-body">아침 햇볕 15분, 따뜻한 물 한 잔으로 하루를 여세요. 봄에는 산책 20분이 좋습니다.</div>
+          </div>
+          <div class="step good">
+            <div class="step-when">5월 ~ 6월</div>
+            <div class="step-body">몸이 가장 가벼운 때입니다. 미뤄 둔 건강검진과 안과 검진을 받으세요.</div>
+          </div>
+          <div class="step">
+            <div class="step-when">7월 ~ 9월</div>
+            <div class="step-body">한낮 더위에는 무리하지 말고 아침저녁으로 가볍게 거으세요.</div>
+          </div>
+          <div class="step care">
+            <div class="step-when">11월 ~ 12월</div>
+            <div class="step-body">찬 기운이 세지는 때입니다. 손발과 무릎을 따뜻하게 하고 일찍 주무세요.</div>
+          </div>
+        </div>
+        <div class="note blue">
+          <strong class="note-title">무릎·관절 지키는 법</strong>
+          <p class="item">쪼그려 앉기보다 의자에 앉아 일하고, 무릎이 시리면 수건을 데워 감싸 주세요.</p>
+        <p class="item">찬 바닥에 맨몸으로 앉지 말고 밤에는 양말을 신으세요.</p>
+        </div>
+        <div class="note gold">
+          <strong class="note-title">기관지·눈 지키는 법</strong>
+          <p class="item">감기 기운이 있으면 마스크를 쓰세요. 독감 예방접종은 9~10월에 받으세요.</p>
+        <p class="item">휴대폰과 TV는 30분마다 눈을 쉬게 하고, 침침함이 오래가면 안과에 가세요.</p>
+        </div>
+        <p class="warn-line">조심할 때 — <b>11~12월</b>, 그리고 아픈데 참고 일하는 것. 병원 갈 날은 미루지 마세요.</p>
+        <div class="answer-box">
+          <span class="q-badge">질문 2</span>
+          <h3 class="answer-title">돈은 어떤 흐름이고, 언제 조심해야 하나요?</h3>
+          <p class="answer-line">들어오는 문이 열리는 해입니다.<br>다만 3월·10월, 11~12월에는 지갑을 닫으세요.</p>
+          <p class="answer-desc">어머님은 베풀고 챙기는 기운이 많아 돈이 들어와도 정 많은 쪽으로 나가기 쉬운 분이세요. 내년에는 기쁨과 손재주, 사람 사이에서 돈이 들어오는 창고가 열립니다. 미뤄 둔 받을 돈도 움직이고, 손으로 해내는 작은 일이 제값을 받아요.</p>
+          <p class="answer-desc">가장 조심할 것은 “웃으며 오는 돈 이야기”예요. 보증, 높은 이자, 같이 투자하자는 말은 거절하고 10만 원 넘는 지출은 하루 재우세요.</p>
+        </div>
+        <div class="timeline">
+          <div class="step good">
+            <div class="step-when">2월<br><small>(2월 6일)</small></div>
+            <div class="step-body">통장을 하나로 정리하고 정기적으로 들어오는 돈(연금·보험금·정산금)을 한 장에 적어 보세요.</div>
+          </div>
+          <div class="step good">
+            <div class="step-when">4월<br><small>(4월 7일)</small></div>
+            <div class="step-body">계약과 도장을 놓기 좋은 때입니다. 조건은 말이 아니라 종이에 적으세요.</div>
+          </div>
+          <div class="step good">
+            <div class="step-when">6월<br><small>(6월 6일)</small></div>
+            <div class="step-body">사람을 통해 돈이 붙는 달입니다. 소개와 단골이 움직이니 좋은 이야기를 나눠 보세요.</div>
+          </div>
+          <div class="step care">
+            <div class="step-when">3월 · 10월</div>
+            <div class="step-body">말다툼과 서류 문제가 생기기 쉬워요. 큰 지출·보증·대출은 피하고 약속은 문자로 남기세요.</div>
+          </div>
+          <div class="step care">
+            <div class="step-when">11월 ~ 12월</div>
+            <div class="step-body">생각이 많아져 지출이 흔들려요. 충동구매와 “한 번만” 하는 투자는 끊고 12월 20일 전에 세금을 끝내세요.</div>
+          </div>
+        </div>
+        <div class="note gold">
+          <strong class="note-title">돈이 잘 붙는 비책</strong>
+          <p class="item">수입이 들어오면 30%는 손대지 않는 통장에 먼저 넣어 두세요.</p>
+        <p class="item">고정 지출(통신비·보험·구독료)을 적어 매달 1일에 확인하세요.</p>
+        <p class="item">지갑과 가방에는 붉은색·주황색·초록색 소품을 곁들이세요.</p>
+        </div>
+        <div class="answer-box">
+          <span class="q-badge">질문 3</span>
+          <h3 class="answer-title">혼자 지내는데, 앞으로 도움되는 좋은 인연이 올까요?</h3>
+          <p class="answer-line">네, 문이 열립니다.<br>4월과 6월, 사람 많은 자리에서 먼저 웃어 주세요.</p>
+          <p class="answer-desc">어머님의 배우자 자리에는 사람을 끄는 기운이 타고나 있습니다. 나이가 들어도 호감 가는 분이 나타나는 분이에요. 내년에는 사람을 모으는 기운이 붙어 4월(귀인·인덕)과 6월(사람·인연)에 문이 넓게 열립니다.</p>
+          <p class="answer-desc">어르신들이 농담 삼아 “좋은 애인 하나 생기겠네” 하시는 그 인연, 내년에 문이 열립니다. 다만 “애인”이라는 이름보다 <b>함께 밥 먹고 걷고 이야기하는 동반자</b>로 먼저 다가와요. 먼저 웃으실 때 들어오는 문이라 모임과 소개를 피하지 마세요.</p>
+        </div>
+        <div class="timeline">
+          <div class="step good">
+            <div class="step-when">4월<br><small>(4월 7일 전후)</small></div>
+            <div class="step-body">사람의 문이 열리는 첫 번째 때입니다. 동창회·봉사 모임·문화센터에 나가 보세요.</div>
+          </div>
+          <div class="step good">
+            <div class="step-when">6월<br><small>(6월 6일 전후 2주)</small></div>
+            <div class="step-body">인덕이 붙는 두 번째 때입니다. 소개 자리는 거절하지 말고 밝은 색 스카프를 얹어 보세요.</div>
+          </div>
+          <div class="step">
+            <div class="step-when">8월 ~ 9월</div>
+            <div class="step-body">서로 편해지는 때입니다. 밥 한 번, 차 한 잔 가볍게 청해 보세요.</div>
+          </div>
+          <div class="step good">
+            <div class="step-when">2028년 ~ 2029년</div>
+            <div class="step-body">인연의 문이 한 번 더 열립니다. 올해 만난 인연이 오래 이어지거나 새 인연이 찾아옵니다.</div>
+          </div>
+          <div class="step care">
+            <div class="step-when">3월<br><small>(3월 6일 전후 2주)</small></div>
+            <div class="step-body">오해와 소문이 생기기 쉬워요. 웃으며 다가오는 사람도 돈 이야기가 나오면 조심하세요.</div>
+          </div>
+        </div>
+        <div class="note blue">
+          <strong class="note-title">좋은 인연 — 어떤 사람인가요</strong>
+          <p class="item"><b>밝고 표현이 분명한 사람</b> — 웃음이 많고 분위기를 살려 어머님 속 어두운 기운을 비춰요.</p>
+        <p class="item"><b>말이 통하고 감정 기복이 적은 사람</b> — 어머님이 한 말을 기억해 주는 분이에요.</p>
+        <p class="item"><b>쥐띠·원숭이띠(양력 1월·8월생)에게서 좋은 기운을 받아요.</b> 먼저 인사해 보세요.</p>
+        <p class="item"><b>손이 따뜻하고 먼저 챙겨 주는 사람</b> — 살짝 연하도 좋아요.</p>
+        </div>
+        <div class="note green">
+          <strong class="note-title">이런 사람은 피하세요</strong>
+          <p class="item"><b>웃으면서 돈 이야기를 꺼내는 사람</b> — 보증·대출·투자 이야기가 나오면 멈추세요.</p>
+        <p class="item"><b>“내 편”을 자처하며 가족과 거리를 두게 하는 사람.</b></p>
+        <p class="item"><b>생각만 많고 말을 돌리는 사람, 기분 따라 욱하는 사람</b> — 오래 있으면 지쳐요.</p>
+        <p class="item"><b>말이 날카롭고 사람을 재단하는 사람.</b></p>
+        </div>
+        <p class="warn-line">한 줄 부탁 — 좋은 인연이 와도 돈과 집은 내 이름으로 지키세요.</p>
+      </section>
+
+      <section class="card chapter" id="ch3">
+        <div class="ch-head">
+          <span class="ch-num">3</span>
+          <h2 class="ch-title">2027년 1월~12월 월별 흐름</h2>
+        </div>
+        <p class="lead">2027년 한 해를 달마다 풀어드립니다. 달은 평소 쓰는 달력(양력) 기준이고, <b>좋음</b>인 달에 중요한 일을, <b>조심</b>인 달에는 큰 결정을 미루시면 됩니다.</p>
+        <div class="half-grid">
+          <div class="half-box">
+            <strong class="half-title">상반기 — 봄볕이 들고 사람이 오는 때</strong>
+            <p>1월은 계획만 세우세요. <b>2월부터 움직입니다.</b> 2월 6일과 4월 7일에 좋은 일을, <b>4월과 6월</b>에 사람을 만나세요. 3월은 말다툼과 보증만 피하세요.</p>
+          </div>
+          <div class="half-box">
+            <strong class="half-title">하반기 — 거두고 지키는 때</strong>
+            <p><b>7~9월은 정리하는 때</b>입니다. 잘되는 일만 남기고 서류와 약속을 확정하세요. <b>10~12월은 큰 결정을 미루고</b> 몸을 따뜻하게 하며 한 해를 마무리합니다.</p>
+          </div>
+        </div>
+        <div class="month-list">
+          <div class="month-card m-care">
+            <div class="m-head"><span class="m-name">1월</span><span class="m-tag t-care">조심</span></div>
+            <p class="m-body">새해지만 서두르지 마세요. 카드값과 미수금을 정리하고 목표는 하나만 세우세요. 큰 계약·이사·보증은 피하고 몸을 따뜻하게 하세요.</p>
+          </div>
+          <div class="month-card m-good">
+            <div class="m-head"><span class="m-name">2월</span><span class="m-tag t-good">좋음</span></div>
+            <p class="m-body">봄기운이 들어오는 달입니다. 2월 6일은 좋은 일을 시작하기 좋은 날입니다. 새 일과 첫걸음을 이때 내보내고, 큰 투자는 천천히 하세요.</p>
+          </div>
+          <div class="month-card m-care">
+            <div class="m-head"><span class="m-name">3월</span><span class="m-tag t-care">조심</span></div>
+            <p class="m-body">사람과 소문이 많아 말다툼이 생기기 쉬운 달입니다. 동업·보증은 승낙하지 말고, 웃으며 오는 “내 편”도 돈 이야기가 나오면 조심하세요.</p>
+          </div>
+          <div class="month-card m-best">
+            <div class="m-head"><span class="m-name">4월</span><span class="m-tag t-best">아주 좋음</span></div>
+            <p class="m-body">2027년 가장 좋은 달입니다. 4월 7일은 계약과 도장을 놓기 좋은 날이에요. 사람의 문도 넓게 열리니 모임과 소개를 피하지 말고 조건은 종이에 적으세요.</p>
+          </div>
+          <div class="month-card m-good">
+            <div class="m-head"><span class="m-name">5월</span><span class="m-tag t-good">좋음</span></div>
+            <p class="m-body">불기운이 오르는 달입니다. 단골과 이웃을 챙기고 해 오신 일을 점검하세요. 큰 결정은 다음 달로 넘기고 저녁 산책을 택하세요.</p>
+          </div>
+          <div class="month-card m-best">
+            <div class="m-head"><span class="m-name">6월</span><span class="m-tag t-best">아주 좋음</span></div>
+            <p class="m-body">사람·인연·협력이 붙는 달입니다. 6월 6일 전후 2주 안에 먼저 연락하고 소개 자리를 피하지 마세요. 화가 나도 감정싸움은 멈추세요.</p>
+          </div>
+          <div class="month-card m-plain">
+            <div class="m-head"><span class="m-name">7월</span><span class="m-tag t-plain">보통</span></div>
+            <p class="m-body">일이 결실로 묶이는 달입니다. 잘되는 것만 남기고 수입과 지출을 한 장에 적어 보세요. 무리한 확장보다 하나에 집중하세요.</p>
+          </div>
+          <div class="month-card m-plain">
+            <div class="m-head"><span class="m-name">8월</span><span class="m-tag t-plain">보통</span></div>
+            <p class="m-body">매듭을 정리하는 달입니다. 안 되는 일과 지치는 관계를 정리하고 미뤄 둔 서류나 검진을 처리하세요. 옛 정에 미련은 버리세요.</p>
+          </div>
+          <div class="month-card m-plain">
+            <div class="m-head"><span class="m-name">9월</span><span class="m-tag t-plain">보통</span></div>
+            <p class="m-body">거두는 달입니다. 약속과 계약을 확인해 도장을 찍을 일은 이때 확정하세요. 80%면 충분하니 완벽에 욕심내지 말고 몸도 쉬어 주세요.</p>
+          </div>
+          <div class="month-card m-care">
+            <div class="m-head"><span class="m-name">10월</span><span class="m-tag t-care">조심</span></div>
+            <p class="m-body">돈이 통장에 남는 달입니다. 다만 말다툼과 서류 문제가 생기기 쉬워요. 수입의 30%는 묶어 두고 큰 지출·보증은 피하세요. 약속은 문자로 남기세요.</p>
+          </div>
+          <div class="month-card m-care">
+            <div class="m-head"><span class="m-name">11월</span><span class="m-tag t-care">조심</span></div>
+            <p class="m-body">찬 기운이 세지는 달입니다. 밤샘 생각과 카페인·짠 국물을 줄이고, 이사나 큰 결정은 서면으로 확인하세요.</p>
+          </div>
+          <div class="month-card m-care">
+            <div class="m-head"><span class="m-name">12월</span><span class="m-tag t-care">조심</span></div>
+            <p class="m-body">한 해를 닫는 달입니다. 20일 전까지 세금·정산·미수금을 끝내고 계획은 한 장으로 쓰세요. 연말 들떠 과소비하지 마세요.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card chapter" id="ch4">
+        <div class="ch-head">
+          <span class="ch-num">4</span>
+          <h2 class="ch-title">건강 챙김 & 행운을 부르는 생활 비책</h2>
+        </div>
+        <p class="lead">작은 습관 몇 가지만 지키시면 2027년 한 해가 훨씬 편안해집니다.</p>
+        <div class="luck-grid">
+          <div class="luck-tile"><span class="luck-key">조심할 부위</span><span class="luck-val">무릎 · 허리 · 관절 · 기관지 · 눈</span></div>
+          <div class="luck-tile"><span class="luck-key">잘 맞는 색</span><span class="luck-val">붉은색 · 주황색 · 초록색</span></div>
+          <div class="luck-tile"><span class="luck-key">피할 색</span><span class="luck-val">검은색 · 파란색 · 회색</span></div>
+          <div class="luck-tile"><span class="luck-key">잘 맞는 방향</span><span class="luck-val">남쪽(불빛) · 동쪽(초록 화분)</span></div>
+          <div class="luck-tile"><span class="luck-key">행운의 숫자</span><span class="luck-val">2 · 7 · 3 · 8 (특히 2와 7)</span></div>
+          <div class="luck-tile"><span class="luck-key">조심할 숫자</span><span class="luck-val">1 · 6</span></div>
+          <div class="luck-tile"><span class="luck-key">가장 좋은 달</span><span class="luck-val">2월 · 4월 · 5월 · 6월</span></div>
+          <div class="luck-tile"><span class="luck-key">조심할 달</span><span class="luck-val">1월 · 3월 · 10~12월</span></div>
+        </div>
+        <div class="note blue">
+          <strong class="note-title">☀️ 건강 — 몸을 따뜻하게 데워 주세요</strong>
+          <p class="item">찬 기운이 많아 <b>무릎·허리·관절, 기관지, 눈</b>을 먼저 챙기셔야 합니다.</p>
+        <p class="item"><b>아침 햇볕 15분</b>과 커튼 열기로 하루를 시작하고, 자기 전에는 무릎을 따뜻하게 감싸 주세요.</p>
+        <p class="item">찬 음료·짠 국물·카페인은 줄이고 미지근한 물을 조금씩 드세요. 해 질 무렵 20분 걷기가 좋습니다.</p>
+        </div>
+        <div class="note gold">
+          <strong class="note-title">🍀 행운을 부르는 생활 비책</strong>
+          <p class="item"><b>거실 남쪽에 따뜻한 조명 한 개</b>를 두고 저녁마다 10분 밝혀 두세요. <b>동쪽에는 초록 화분 하나</b>를 두세요.</p>
+        <p class="item">옷과 가방에는 <b>붉은색·주황색·보라색·초록색</b>을 곁들이고, 검은색·파란색·회색은 줄이세요.</p>
+        <p class="item"><b>행운의 숫자는 2·7·3·8</b>이고 1·6은 피하세요. 중요한 일은 2월 6일·4월 7일·6월 6일에 하세요.</p>
+        <p class="item"><b>피할 것:</b> 큰 지출, 충동 투자, 보증, 높은 이자를 주겠다는 말.</p>
+        </div>
+        <div class="note green">
+          <strong class="note-title">🤝 곁에 둘 사람, 조심할 사람</strong>
+          <p class="item"><b>곁에 둘 사람:</b> 밝고 표현이 분명한 사람, 말이 통하는 사람, 쥐띠·원숭이띠.</p>
+        <p class="item"><b>조심할 사람:</b> 웃으며 돈·보증 이야기를 꺼내는 사람, “내 편”을 자처하며 가족과 거리를 두게 하는 사람.</p>
+        </div>
+      </section>
+
+      <section class="card chapter" id="ch5">
+        <div class="ch-head">
+          <span class="ch-num">5</span>
+          <h2 class="ch-title">타고난 성품 한 장 정리</h2>
+        </div>
+        <p class="p">겉으로는 순하고 다정한데, 속은 여간해서 흔들리지 않는 단단한 분이세요. 담쟁이 덩굴처럼 어떤 바위 밑에서도 뿌리내리고 감아 오르는 끈기가 있습니다. 싫은 소리를 잘 못 해 “제가 할게요”가 먼저 나오고, 서운함은 혼자 삭이다가 조용히 거리를 두는 편이에요.</p>
+        <p class="p">정이 많고 베푸는 것을 좋아하며, 손재주와 눈썰미가 좋아 직접 무언가를 해내는 재주가 있습니다. 다만 남의 눈치에 내 판을 놓치기 쉽고, 이용하는 사람도 웃어넘기시곤 해요.</p>
+        <p class="p">2027년에는 부탁을 받으면 하루 생각한 뒤 대답하시고, 돈이 오가는 일은 꼭 문자와 종이로 남기세요. 서운한 일은 참지 말고 그날그날 작게 말씀하시는 것이 복을 지키는 길입니다.</p>
+        <div class="note gold">
+          <strong class="note-title">복을 지키는 세 가지</strong>
+          <p class="item"><span class="num">하나.</span> 부탁받으면 바로 “내가 해 줄게” 하지 말고, 하루 생각한 뒤 대답하세요.</p>
+        <p class="item"><span class="num">둘.</span> 돈이 오가는 일은 꼭 문자와 종이로 남기세요.</p>
+        <p class="item"><span class="num">셋.</span> 서운한 일은 참지 말고 그날그날 작게 말하세요.</p>
+        </div>
+      </section>
+
+  <section class="card recheck">
+        <h2 class="card-title">꼭 기억할 세 가지</h2>
+        <p class="recheck-line"><span class="recheck-num">1</span> 건강은 <b>무릎·허리·관절·기관지·눈</b>. 아침 햇볕 15분, 몸을 따뜻하게.</p>
+        <p class="recheck-line"><span class="recheck-num">2</span> <b>4월과 6월</b>에 사람을 만나고, 4월 7일·6월 6일은 좋은 일을 배치하세요. 1·3·10~12월은 큰 결정을 미루세요.</p>
+        <p class="recheck-line"><span class="recheck-num">3</span> 웃으며 오는 돈 이야기(보증·대출·투자)는 거절하고, <b>수입의 30%는 따로 묶어 두세요</b>.</p>
+      </section>
+
+  <section class="closing">
+        <p>어머님, 그동안 참고 견뎌 오신 시간이 헛되지 않았습니다. 2027년에는 얼었던 땅이 풀리고, 베푸신 정이 사람과 돈으로 돌아옵니다.</p>
+        <p>몸을 따뜻하게 하시고 사람 많은 자리에서 먼저 웃어 주세요. 좋은 인연은 그 웃음 속에서 찾아옵니다.</p>
+        <p>올 한 해 건강하시고, 웃는 날이 많은 한 해가 되시길 바랍니다. 😊</p>
+      </section>
+
+  <p class="disclaimer">※ 이 글은 재미와 참고를 위한 내용입니다. 건강과 큰돈 문제는 병원과 전문가 상담을 함께 받으시면 더 안전합니다.</p>
+</div>
+<button type="button" class="to-top" id="toTop" aria-label="맨 위로">↑ 위로</button>
+<script>
+(function() {
+  var top = document.getElementById('toTop');
+  function onScroll() {
+    if (top) top.classList.toggle('show', (window.scrollY || 0) > 500);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  if (top) top.addEventListener('click', function() {
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); }
+  });
+  var links = document.querySelectorAll('.jump a');
+  Array.prototype.forEach.call(links, function(a) {
+    a.addEventListener('click', function(e) {
+      var el = document.querySelector(a.getAttribute('href'));
+      if (!el) return;
+      e.preventDefault();
+      var y = el.getBoundingClientRect().top + (window.scrollY || 0) - 12;
+      try { window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); } catch (err) { window.scrollTo(0, Math.max(0, y)); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
