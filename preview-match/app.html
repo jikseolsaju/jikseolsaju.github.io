@@ -3801,14 +3801,15 @@ input::placeholder { color: var(--dim); }
       '<span class="chip">✍️ 계약·도장 날 · ' + ctx.luckText + '</span>' +
       '</div>';
   }
-  function makePillarHtml(label, p, isDay) {
+  function makePillarHtml(label, p, isDay, suffix) {
+    const tail = suffix !== undefined ? suffix : (isDay ? ' ★나' : '');
     if (!p) {
-      return '<div class="pillar"><div class="pillar-label">' + label + '</div><div class="char-box"><div class="hanja" style="color:var(--dim)">?<small>미상</small></div><div class="hanja" style="color:var(--dim)">?<small>미상</small></div></div></div>';
+      return '<div class="pillar"><div class="pillar-label">' + label + tail + '</div><div class="char-box"><div class="hanja" style="color:var(--dim)">?<small>미상</small></div><div class="hanja" style="color:var(--dim)">?<small>미상</small></div></div></div>';
     }
     const st = STEMS[p.s];
     const br = BRANCHES[p.b];
     return '<div class="pillar ' + (isDay ? 'day' : '') + '">' +
-      '<div class="pillar-label">' + label + (isDay ? ' ★나' : '') + '</div>' +
+      '<div class="pillar-label">' + label + tail + '</div>' +
       '<div class="char-box">' +
       '<div class="hanja el-' + st.el + '">' + st.k + '<small>' + st.name + '</small></div>' +
       '<div class="hanja el-' + br.el + '">' + br.k + '<small>' + br.ani + '</small></div>' +
@@ -4738,18 +4739,18 @@ input::placeholder { color: var(--dim); }
 
   // ── 화면용 사주판 · 단단 요약 ─────────────────────────────────────
   function matchPillarsHtml(m) {
-    function personRow(ctx, name, tag) {
+    function personRow(ctx, name, tag, suffix) {
       return '<div class="match-person">' +
         '<div class="match-person-head"><b>' + name + '</b><span class="mh-tag">' + tag + '</span>' +
         '<span>' + ctx.dayStem.name + ' 기운 · ' + ctx.season.name + '</span></div>' +
         '<div class="pillars">' +
-        makePillarHtml('태어난 시간', ctx.pil.hour, false) +
-        makePillarHtml('태어난 날 ★중심', ctx.pil.day, true) +
-        makePillarHtml('태어난 달', ctx.pil.month, false) +
-        makePillarHtml('태어난 해', ctx.pil.year, false) +
+        makePillarHtml('태어난 시간', ctx.pil.hour, false, '') +
+        makePillarHtml('태어난 날', ctx.pil.day, true, suffix) +
+        makePillarHtml('태어난 달', ctx.pil.month, false, '') +
+        makePillarHtml('태어난 해', ctx.pil.year, false, '') +
         '</div></div>';
     }
-    return personRow(m.a, m.aName, '나') + personRow(m.b, m.bName, '상대');
+    return personRow(m.a, m.aName, '나', ' ★나') + personRow(m.b, m.bName, '상대', ' ★상대');
   }
 
   function matchElBarsHtml(m) {
@@ -5311,7 +5312,7 @@ input::placeholder { color: var(--dim); }
     const wl = document.getElementById('worryLabelText');
     if (wl) wl.textContent = isMatch ? '궁합에서 제일 궁금한 점 한 줄' : '지금 제일 답답한 고민 한 줄';
     const wo = document.getElementById('worryOptText');
-    if (wo) wo.textContent = isMatch ? '(선택 · 제1장 첫머리 맞춤 답변)' : '(선택 · 제1장 첫머리 맞춤 답변)';
+    if (wo) wo.textContent = isMatch ? '(선택)' : '(선택 · 제1장 첫머리 맞춤 답변)';
     const wIn = document.getElementById('worryInput');
     if (wIn && wIn.setAttribute) wIn.setAttribute('placeholder', isMatch ? '예: 이 사람과 결혼하면 어떨까요, 같이 장사해도 될까요' : '예: 가게 매출, 이 사람과 결혼, 이직');
     applyMatchModeUi(isMatch);
@@ -6990,9 +6991,9 @@ input::placeholder { color: var(--dim); }
       imgFlow(l, [imgHeroAtom(m, ctx, innerW)], { padX: 0 });
       imgFlow(l, [imgSectionHeadAtom(m, '두 사람 사주판', ctx.matchBadge || '2인 궁합', innerW)], { padX: 0 });
       imgFlow(l, [imgPersonHeadAtom(m, ctx, '나', innerW)], { padX: 0 });
-      imgFlow(l, [imgPillarsAtom(m, ctx, innerW, ['태어난 시간', '태어난 날 ★중심', '태어난 달', '태어난 해'])], { padX: 0 });
+      imgFlow(l, [imgPillarsAtom(m, ctx, innerW, ['태어난 시간', '태어난 날 ★나', '태어난 달', '태어난 해'])], { padX: 0 });
       imgFlow(l, [imgPersonHeadAtom(m, bctx, '상대', innerW)], { padX: 0 });
-      imgFlow(l, [imgPillarsAtom(m, bctx, innerW, ['태어난 시간', '태어난 날 ★중심', '태어난 달', '태어난 해'])], { padX: 0 });
+      imgFlow(l, [imgPillarsAtom(m, bctx, innerW, ['태어난 시간', '태어난 날 ★상대', '태어난 달', '태어난 해'])], { padX: 0 });
       imgFlow(l, [imgPersonHeadAtom(m, ctx, '나', innerW)], { padX: 0 });
       imgFlow(l, [imgElBarsAtom(m, ctx, innerW)], { padX: 0 });
       imgFlow(l, [imgPersonHeadAtom(m, bctx, '상대', innerW)], { padX: 0 });
