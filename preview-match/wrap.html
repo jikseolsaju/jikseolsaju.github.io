@@ -32,6 +32,7 @@
       if (q.get('mbirth') !== null) st.matchBirth = q.get('mbirth') || '';
       if (q.get('mcal')) st.matchCalType = q.get('mcal');
       if (q.get('mhour') !== null && q.get('mhour') !== '') st.matchHour = q.get('mhour');
+      if (w.__SAJU_API.syncInputs) w.__SAJU_API.syncInputs();
       w.__SAJU_API.render();
       var target = q.get('to');
       if (target) {
