@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F2A44">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="달빛사주 2027 정미년 — 100% 비대면 웹리포트. 패키지를 고르고 신청서를 쓰면 카톡으로 보낼 신청서 문구가 자동으로 정리돼요.">
+<title>달빛사주 · 2027 정미년 자동 접수</title>
+<style>
+:root{
+  --bg:#FBF7F0;
+  --paper:#FFFDF8;
+  --paper-2:#F8F1E3;
+  --navy:#1F2A44;
+  --navy-deep:#131B2F;
+  --navy-2:#2B3856;
+  --gold:#C9A45C;
+  --gold-hi:#E3C17D;
+  --gold-pale:#F3E6C9;
+  --gold-ink:#84601F;
+  --ink:#1F2A44;
+  --ink-2:#48546D;
+  --muted:#7C8395;
+  --line:#E4D7BF;
+  --line-2:#D2C1A2;
+  --err:#B6523A;
+  --sans:'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Noto Sans CJK KR','Malgun Gothic',sans-serif;
+  --serif:'AppleMyungjo','NanumMyeongjo','Noto Serif KR','Noto Serif CJK KR',serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#EFE6D4}
+body{
+  margin:0;position:relative;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68;
+  letter-spacing:-0.01em;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased;
+  padding-bottom:calc(92px + env(safe-area-inset-bottom));
+}
+/* 한지 바탕 + 달빛 */
+body::before{
+  content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(72% 30% at 100% 0%, rgba(201,164,92,.34) 0%, rgba(201,164,92,0) 70%),
+    radial-gradient(60% 26% at 0% 8%, rgba(31,42,68,.07) 0%, rgba(31,42,68,0) 70%),
+    linear-gradient(180deg,#FBF7F0 0%, #F8F2E6 46%, #F3EAD9 100%);
+}
+body::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .46 0 0 0 0 .34 0 0 0 0 .16 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px 180px;
+}
+.wrap{width:100%;max-width:432px;margin:0 auto;padding-left:16px;padding-right:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 상단 */
+.top{padding:14px 0 2px}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--navy)}
+.brand-moon{width:25px;height:25px;flex:0 0 auto}
+.brand-name{font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:.03em;line-height:1}
+.year-pill{font-size:12px;font-weight:700;color:var(--gold-ink);border:1px solid var(--gold);border-radius:999px;padding:4px 11px;background:rgba(255,253,248,.72);letter-spacing:.03em;white-space:nowrap}
+
+/* 히어로 */
+.hero{
+  position:relative;overflow:hidden;margin-top:12px;border-radius:26px;padding:28px 22px 22px;color:#F7F1E4;
+  background:linear-gradient(158deg,#28375A 0%, #1F2A44 46%, #151E36 100%);
+  box-shadow:0 22px 44px -22px rgba(19,27,47,.62), 0 2px 0 rgba(255,255,255,.05) inset;
+}
+.hero::before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,164,92,.5);border-radius:19px;pointer-events:none}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(58% 46% at 94% 4%, rgba(227,193,125,.34) 0%, rgba(227,193,125,0) 72%),
+    radial-gradient(46% 30% at 4% 100%, rgba(201,164,92,.14) 0%, rgba(201,164,92,0) 70%);
+}
+.hero > *{position:relative;z-index:1}
+.hero-moon{position:absolute;top:14px;right:14px;width:78px;height:78px;z-index:0;filter:drop-shadow(0 0 16px rgba(227,193,125,.45))}
+.hero-eyebrow{margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.15em;color:var(--gold-hi)}
+.hero h1{margin:0 0 16px;font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.44;letter-spacing:-.005em;color:#FFF9EC}
+.hero h1 .g{color:var(--gold-hi)}
+.hero-lead{margin:0 0 9px;font-size:14.5px;line-height:1.8;color:#D9D3C6}
+.hero-lead:last-of-type{margin-bottom:0}
+.hero-chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:16px 0 18px}
+.hero-chips li{font-size:12px;font-weight:700;color:#F3E4C2;border:1px solid rgba(201,164,92,.55);background:rgba(201,164,92,.15);border-radius:999px;padding:5px 10px;white-space:nowrap}
+.btn-gold{
+  display:block;text-align:center;text-decoration:none;font-weight:800;font-size:16px;color:#1A2338;
+  background:linear-gradient(180deg,#EDD297 0%, #C9A45C 100%);border-radius:14px;padding:15px 16px;letter-spacing:.01em;
+  box-shadow:0 10px 20px -10px rgba(201,164,92,.6), inset 0 1px 0 rgba(255,255,255,.55);
+}
+.btn-gold:active{transform:translateY(1px)}
+
+/* 섹션 공통 */
+.sec-title{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.42;color:var(--navy);margin:0 0 12px;letter-spacing:-.01em}
+.sec-kicker{margin:0 0 5px;font-size:12px;font-weight:800;color:var(--gold-ink);letter-spacing:.14em}
+.sec-lead{margin:0 0 16px;font-size:14px;line-height:1.72;color:var(--ink-2)}
+
+/* 진행 순서 */
+.steps{margin-top:28px}
+.step-list{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.step-list li{display:flex;gap:12px;background:rgba(255,253,248,.8);border:1px solid var(--line);border-radius:16px;padding:13px 14px}
+.step-list .n{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold-hi);display:grid;place-items:center;font-weight:800;font-size:13.5px;margin-top:1px}
+.step-list b{display:block;font-size:15px;color:var(--navy);line-height:1.45}
+.step-list p{margin:2px 0 0;font-size:13.5px;line-height:1.66;color:var(--ink-2)}
+
+/* 패키지 */
+.packages{margin-top:32px;scroll-margin-top:12px}
+.pkg-list{display:grid;gap:16px;margin-top:2px;padding-top:8px}
+.pkg{
+  position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;
+  background:var(--paper);border:1.5px solid var(--line);border-radius:22px;padding:20px 18px 18px;
+  box-shadow:0 8px 20px -14px rgba(31,42,68,.25);transition:border-color .18s, box-shadow .18s, background .18s;
+  -webkit-tap-highlight-color:transparent;
+}
+.pkg-standard{border-color:rgba(31,42,68,.5);background:linear-gradient(180deg,#FFFDF8 0%, #FBF4E5 100%)}
+.pkg.is-on{border-color:var(--navy);background:var(--paper);box-shadow:0 0 0 3px var(--gold), 0 18px 32px -18px rgba(31,42,68,.5)}
+.pkg:focus-visible{outline:none;box-shadow:0 0 0 3px var(--gold), 0 0 0 5px var(--navy)}
+.pkg-ribbon{
+  position:absolute;top:-11px;left:18px;font-size:11.5px;font-weight:800;color:#1B2439;letter-spacing:.06em;
+  background:linear-gradient(180deg,#EDD297,#C9A45C);border-radius:999px;padding:3px 11px;
+  box-shadow:0 3px 8px -4px rgba(90,66,18,.6), inset 0 0 0 1px rgba(255,255,255,.45);
+}
+.pkg-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pkg-name{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--navy);letter-spacing:.01em;line-height:1.3}
+.pkg-check{flex:0 0 22px;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line-2);background:#fff;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.pkg-check::after{content:"✓";font-size:12px;font-weight:800;color:transparent;line-height:1}
+.pkg.is-on .pkg-check{background:var(--navy);border-color:var(--navy)}
+.pkg.is-on .pkg-check::after{color:var(--gold-hi)}
+.pkg-sub{display:block;font-size:13px;color:var(--ink-2);margin-top:1px}
+.pkg-price{display:flex;align-items:baseline;gap:3px;margin:12px 0 0;line-height:1}
+.pkg-price .won{font-size:34px;font-weight:800;letter-spacing:-.035em;color:var(--navy)}
+.pkg-price .unit{font-size:16px;font-weight:800;color:var(--navy);margin-left:1px}
+.pkg-orig{display:block;margin-top:6px;font-size:12.5px;color:var(--muted)}
+.pkg-orig s{text-decoration-thickness:1px}
+.pkg-for{display:block;margin:12px 0 0;padding:9px 11px;background:var(--paper-2);border:1px solid var(--line);border-radius:11px;font-size:13px;line-height:1.55;color:var(--ink-2)}
+.pkg-for b{color:var(--gold-ink);font-weight:800;margin-right:4px}
+.pkg-feats{display:block;margin:12px 0 0;padding:11px 0 0;border-top:1px dashed var(--line-2)}
+.feat{display:flex;gap:8px;font-size:14px;line-height:1.6;color:var(--ink);padding:3px 0}
+.feat::before{content:"";flex:0 0 6px;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:8px}
+.feat b{font-weight:800;color:var(--navy)}
+.feat.plus::before{border-radius:1px;transform:rotate(45deg);background:var(--navy)}
+.pkg-cta{display:block;margin-top:14px;text-align:center;font-weight:800;font-size:14.5px;line-height:1.3;padding:12px 10px;border-radius:12px;border:1.5px solid var(--navy);color:var(--navy);background:transparent;transition:background .15s,color .15s}
+.pkg.is-on .pkg-cta{background:var(--navy);color:#FAF3E3;box-shadow:inset 0 0 0 1px rgba(201,164,92,.45)}
+.pkg-foot{margin:16px 0 0;padding:12px 13px;border-radius:13px;background:rgba(201,164,92,.11);border:1px solid rgba(201,164,92,.38);font-size:12.5px;line-height:1.68;color:var(--ink-2)}
+
+/* 신청서 */
+.apply{margin-top:36px;scroll-margin-top:12px}
+.form-card{
+  position:relative;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--navy);
+  border-radius:22px;padding:22px 18px 20px;box-shadow:0 18px 40px -26px rgba(31,42,68,.4);
+}
+.badge-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:0 0 8px}
+.badge-txt{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--gold-ink)}
+.form-card h2{margin:0 0 8px}
+.form-lead{margin:0 0 12px;font-size:14px;line-height:1.72;color:var(--ink-2)}
+.priv{margin:0;display:flex;gap:8px;align-items:flex-start;padding:11px 12px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line);font-size:12.5px;line-height:1.62;color:var(--ink-2)}
+.priv svg{flex:0 0 15px;width:15px;height:15px;margin-top:3px}
+.group-head{display:flex;align-items:center;gap:9px;margin:26px 0 2px;padding-top:18px;border-top:1px dashed var(--line-2);font-family:var(--serif);font-size:17.5px;font-weight:700;color:var(--navy);line-height:1.35}
+.group-head .gnum{flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:var(--gold-hi);display:grid;place-items:center;font-family:var(--sans);font-size:12.5px;font-weight:800}
+.group-head small{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:2px}
+.group-head:first-of-type{margin-top:22px;padding-top:0;border-top:0}
+
+.field{margin-top:16px}
+.field > label,.field > .label{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px;font-weight:800;color:var(--navy);margin-bottom:7px;line-height:1.4}
+.req{font-size:10.5px;font-weight:700;color:#FFF9EC;background:var(--gold-ink);border-radius:5px;padding:2px 5px;letter-spacing:.02em;line-height:1.3}
+.opt{font-size:10.5px;font-weight:700;color:var(--muted);background:var(--paper-2);border:1px solid var(--line);border-radius:5px;padding:1px 5px;line-height:1.4}
+input[type="text"],select,textarea{
+  width:100%;font:inherit;font-size:16px;letter-spacing:-.01em;color:var(--navy);background:#FFFEFB;
+  border:1.5px solid var(--line-2);border-radius:12px;padding:11px 12px;min-height:48px;outline:none;
+  transition:border-color .15s, box-shadow .15s, background .15s;
+}
+textarea{resize:vertical;min-height:76px;line-height:1.6;display:block}
+input[type="text"]::placeholder,textarea::placeholder{color:#A9A595}
+input[type="text"]:focus,select:focus,textarea:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(201,164,92,.3)}
+select{
+  -webkit-appearance:none;appearance:none;padding-right:30px;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231F2A44' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 12px center;background-size:11px 8px;
+}
+.field.is-err input[type="text"],.field.is-err select,.field.is-err textarea{border-color:var(--err);background:#FFF8F4}
+.seg{display:flex;gap:8px}
+.seg label{flex:1 1 0;position:relative;display:block;min-width:0}
+.seg input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.seg span{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:7px 4px;
+  border:1.5px solid var(--line-2);border-radius:12px;background:#FFFEFB;font-size:14.5px;font-weight:800;
+  color:var(--ink-2);text-align:center;line-height:1.3;transition:border-color .15s, background .15s, color .15s;
+}
+.seg span small{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+.seg input:checked + span{border-color:var(--navy);background:var(--navy);color:#FFF9EC;box-shadow:0 8px 16px -10px rgba(31,42,68,.65)}
+.seg input:checked + span small{color:var(--gold-hi)}
+.seg input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+.seg.is-err span{border-color:var(--err);background:#FFF8F4}
+.seg-3 span{font-size:13.5px}
+.seg-3 span small{font-size:11px}
+.birth-row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:7px;margin-top:8px}
+.birth-row select{padding-left:9px;padding-right:26px;background-position:right 9px center}
+.chk{display:inline-flex;align-items:center;gap:8px;margin-top:9px;font-size:13.5px;font-weight:700;color:var(--ink-2);cursor:pointer}
+.chk input{width:19px;height:19px;margin:0;accent-color:var(--navy)}
+.hint{margin:8px 0 0;font-size:12.5px;line-height:1.62;color:var(--ink-2)}
+.hint.warn{margin-top:8px;padding:9px 11px;border-radius:10px;background:#FBF0E8;border:1px solid #EFD3C2;color:#8C432C;font-weight:600}
+.premium-box{margin-top:14px;padding:14px 12px 12px;border-radius:15px;background:var(--paper-2);border:1.5px dashed var(--gold)}
+.premium-box .group-sub{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 8px;font-size:13.5px;font-weight:800;color:var(--navy)}
+.premium-box .group-sub em{font-style:normal;font-weight:600;color:var(--muted);font-size:12px}
+.subbox{margin-top:12px;padding:4px 0 0}
+.subbox-title{margin:12px 0 0;font-size:12.5px;font-weight:800;color:var(--gold-ink);letter-spacing:.02em}
+.subbox .field:first-of-type{margin-top:12px}
+.subbox .seg span{min-height:44px;font-size:14px}
+
+/* 접수 버튼 */
+.btn-primary{
+  display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:24px;border:0;cursor:pointer;
+  font:inherit;font-weight:800;font-size:15.5px;line-height:1.4;letter-spacing:-.015em;color:#FFF7E4;
+  background:linear-gradient(180deg,#2C3C60 0%, #1F2A44 100%);border-radius:16px;padding:17px 12px;
+  box-shadow:0 16px 26px -16px rgba(31,42,68,.7), inset 0 0 0 1px rgba(201,164,92,.55);-webkit-tap-highlight-color:transparent;
+}
+.btn-primary:active{transform:translateY(1px)}
+.btn-primary svg{flex:0 0 18px;width:18px;height:18px}
+.form-err{margin:12px 0 0;padding:10px 12px;border-radius:11px;background:#FBF0EA;border:1px solid #EBCDBD;color:var(--err);font-size:13px;font-weight:700;line-height:1.55}
+.form-note{margin:10px 0 0;text-align:center;font-size:12px;color:var(--muted);line-height:1.6}
+
+/* 결과 */
+.result{margin-top:18px;padding:16px 14px 15px;border-radius:18px;background:linear-gradient(180deg,#FFFDF6,#FBF2DF);border:1.5px solid var(--gold);scroll-margin-top:14px}
+.res-title{display:flex;align-items:center;gap:7px;margin:0 0 4px;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--navy)}
+.res-title .ok{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--navy);color:var(--gold-hi);display:grid;place-items:center;font-family:var(--sans);font-size:12.5px;font-weight:800}
+.res-msg{margin:0;font-size:13.5px;line-height:1.62;color:var(--ink-2)}
+.res-msg b{color:var(--navy)}
+.sheet{
+  margin:11px 0 0;padding:13px 12px;border-radius:12px;background:#fff;border:1px solid var(--line);
+  font-family:var(--sans);font-size:13px;line-height:1.7;color:var(--navy);white-space:pre-wrap;
+  word-break:break-word;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all;letter-spacing:-.005em;
+}
+.res-actions{display:flex;gap:8px;margin-top:10px}
+.btn-ghost{
+  flex:1;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:11px;
+  font:inherit;font-weight:800;font-size:13.5px;padding:11px 8px;cursor:pointer;line-height:1.3;
+}
+.btn-ghost:active{background:var(--paper-2)}
+.steps-mini{list-style:none;margin:13px 0 0;padding:0;display:grid;gap:7px}
+.steps-mini li{display:flex;align-items:flex-start;gap:8px;font-size:13.5px;line-height:1.55;color:var(--ink);font-weight:600}
+.steps-mini i{flex:0 0 19px;width:19px;height:19px;border-radius:50%;background:var(--gold);color:#1B2439;font-style:normal;font-size:11px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.acct{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px;padding:12px 12px 12px 14px;border-radius:14px;background:var(--navy);color:#FFF9EC}
+.acct small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--gold-hi);line-height:1.4}
+.acct .num{display:block;font-size:19px;font-weight:800;letter-spacing:.005em;line-height:1.4;margin-top:1px;font-variant-numeric:tabular-nums}
+.acct .own{display:block;font-size:12px;color:#C8C4B4;line-height:1.4;margin-top:1px}
+.acct button{
+  flex:0 0 auto;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:12.5px;color:#1A2338;
+  background:linear-gradient(180deg,#EDD297,#C9A45C);border-radius:10px;padding:10px 12px;white-space:nowrap;
+  box-shadow:0 4px 10px -6px rgba(0,0,0,.5);
+}
+.btn-kakao{
+  display:flex;align-items:center;justify-content:center;gap:7px;margin-top:10px;padding:15px;border-radius:14px;
+  background:#FEE500;color:#3B1E1E;font-weight:800;font-size:15.5px;text-decoration:none;letter-spacing:-.01em;
+  box-shadow:0 10px 18px -12px rgba(120,90,0,.55);
+}
+.btn-kakao svg{flex:0 0 18px;width:18px;height:18px}
+.res-foot{margin:10px 0 0;font-size:12px;line-height:1.6;color:var(--muted);text-align:center}
+
+/* FAQ */
+.faq{margin-top:36px}
+.faq details{background:rgba(255,253,248,.82);border:1px solid var(--line);border-radius:14px;padding:0 14px;margin-top:8px}
+.faq summary{list-style:none;cursor:pointer;padding:14px 26px 14px 0;font-weight:800;font-size:14.5px;color:var(--navy);position:relative;line-height:1.5;-webkit-tap-highlight-color:transparent}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--gold-ink);font-size:19px;font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{padding-bottom:8px}
+.faq .a{margin:0 0 14px;font-size:13.5px;line-height:1.74;color:var(--ink-2)}
+.faq .a a{color:var(--gold-ink);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(132,96,31,.4)}
+
+/* 푸터 */
+.foot{margin-top:36px;padding:24px 16px 28px;text-align:center;border-top:1px solid var(--line);background:rgba(248,241,227,.6)}
+.foot .f-brand{display:inline-flex;align-items:center;gap:7px;font-family:var(--serif);font-size:18px;font-weight:700;color:var(--navy);letter-spacing:.03em}
+.foot .f-brand svg{width:20px;height:20px}
+.foot p{margin:8px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}
+.foot a{color:var(--gold-ink);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(132,96,31,.4)}
+
+/* 하단 고정 바 */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.95);
+  border-top:1px solid var(--line);box-shadow:0 -12px 26px -18px rgba(31,42,68,.45);
+  transition:transform .26s ease;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.sticky.hide{transform:translateY(115%)}
+.sticky .s-l{min-width:0}
+.sticky .s-label{display:block;font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.06em;line-height:1.4}
+.sticky strong{display:block;font-size:15px;color:var(--navy);line-height:1.35;white-space:nowrap}
+.sticky button{flex:0 0 auto;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:14.5px;color:#FFF7E4;background:var(--navy);padding:12px 18px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(201,164,92,.5);-webkit-tap-highlight-color:transparent}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="달빛사주 처음으로">
+      <svg class="brand-moon" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><mask id="bm"><circle cx="15" cy="17.5" r="11" fill="#fff"/><circle cx="22" cy="12.5" r="9.6" fill="#000"/></mask></defs>
+        <circle cx="15" cy="17.5" r="11" fill="#1F2A44" mask="url(#bm)"/>
+        <circle cx="25.5" cy="7" r="1.7" fill="#C9A45C"/>
+        <circle cx="27.5" cy="13" r="1" fill="#C9A45C"/>
+      </svg>
+      <span class="brand-name">달빛사주</span>
+    </a>
+    <span class="year-pill">2027 정미년</span>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- 히어로 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <svg class="hero-moon" viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <radialGradient id="mg" cx="34%" cy="34%" r="78%">
+          <stop offset="0%" stop-color="#FBEBC6"/><stop offset="55%" stop-color="#E0BE7A"/><stop offset="100%" stop-color="#B58A3E"/>
+        </radialGradient>
+        <mask id="mm"><circle cx="64" cy="62" r="36" fill="#fff"/><circle cx="80" cy="52" r="33" fill="#000"/></mask>
+      </defs>
+      <circle cx="64" cy="62" r="36" fill="url(#mg)" mask="url(#mm)"/>
+      <circle cx="30" cy="28" r="2" fill="#F2DDA8" opacity=".9"/>
+      <circle cx="47" cy="17" r="1.3" fill="#F2DDA8" opacity=".7"/>
+      <circle cx="98" cy="94" r="1.7" fill="#F2DDA8" opacity=".6"/>
+      <circle cx="20" cy="80" r="1.2" fill="#F2DDA8" opacity=".55"/>
+      <circle cx="106" cy="32" r="1.2" fill="#F2DDA8" opacity=".7"/>
+    </svg>
+    <p class="hero-eyebrow">2027 정미년 · 비대면 사주 리포트</p>
+    <h1 id="heroTitle">한 해의 날씨를<br>미리 알면,<br><span class="g">마음이 덜 급해집니다</span></h1>
+    <p class="hero-lead">달빛사주는 사주를 ‘인생 날씨 예보’처럼 읽어요. 비가 올 걸 안다고 비를 막을 수는 없지만, 우산을 챙길 수는 있잖아요.</p>
+    <p class="hero-lead">2027 정미년에 내게 어떤 날이 많이 오는지, 언제 힘을 모으고 언제 문을 여는 게 좋은지 — 웹리포트에 담아 카톡 링크로 보내드려요.</p>
+    <ul class="hero-chips">
+      <li>100% 비대면 채팅</li>
+      <li>카톡 링크로 바로 열람</li>
+      <li>PDF 없음 · 계속 다시 보기</li>
+    </ul>
+    <a class="btn-gold" href="#pkg">패키지와 가격 보기 · 4,900원부터</a>
+  </section>
+
+  <!-- 진행 순서 -->
+  <section class="steps" aria-labelledby="stepsTitle">
+    <h2 class="sec-title" id="stepsTitle">이렇게 진행돼요</h2>
+    <ol class="step-list">
+      <li><span class="n">1</span><div><b>패키지를 골라요</b><p>라이트·스탠다드·프리미엄 중 내게 맞는 정도를 고르면, 아래 신청서에 자동으로 담겨요.</p></div></li>
+      <li><span class="n">2</span><div><b>신청서를 쓰고 복사해요</b><p>버튼 한 번이면 카톡에 붙여넣을 신청서 문구가 깔끔하게 정리돼요.</p></div></li>
+      <li><span class="n">3</span><div><b>입금하고 리포트를 받아요</b><p>입금 확인 후 최대 3시간 안에 카톡으로 웹리포트 링크를 보내드려요.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- 패키지 -->
+  <section class="packages" id="pkg" aria-labelledby="pkgTitle">
+    <p class="sec-kicker">2027 정미년 패키지</p>
+    <h2 class="sec-title" id="pkgTitle">세 가지 중 하나를 골라 주세요</h2>
+    <p class="sec-lead">가볍게 한 해의 큰 흐름만 볼지, 결정에 필요한 것까지 깊이 볼지 골라 주세요. 어떤 패키지든 한자는 쓰지 않고 쉬운 말로 적어 드려요.</p>
+
+    <div class="pkg-list" role="radiogroup" aria-label="패키지 선택">
+
+      <!-- 라이트 -->
+      <button type="button" class="pkg" role="radio" aria-checked="false" data-pkg="light">
+        <span class="pkg-head">
+          <span class="pkg-name">라이트</span>
+          <span class="pkg-check" aria-hidden="true"></span>
+        </span>
+        <span class="pkg-sub">가볍게 시작하는 2027 총운</span>
+        <span class="pkg-price"><span class="won">4,900</span><span class="unit">원</span></span>
+        <span class="pkg-orig">오픈특가 · 정가 <s>15,000원</s></span>
+        <span class="pkg-for"><b>이런 분께</b>2027년 큰 흐름을 가볍게 먼저 훑어보고 싶은 분</span>
+        <span class="pkg-feats">
+          <span class="feat"><span><b>2027 정미년 핵심 총운 8장</b> 웹리포트 (7,500자 이상)</span></span>
+          <span class="feat"><span>타고난 기질 · 재물 · 사업 · 인연 · 인간관계 · 월별 운세 · 비책</span></span>
+          <span class="feat"><span>오행 차트로 내 기운의 균형 한눈에</span></span>
+        </span>
+        <span class="pkg-cta">라이트로 신청하기</span>
+      </button>
+
+      <!-- 스탠다드 -->
+      <button type="button" class="pkg pkg-standard is-on" role="radio" aria-checked="true" data-pkg="standard">
+        <span class="pkg-ribbon">추천</span>
+        <span class="pkg-head">
+          <span class="pkg-name">스탠다드</span>
+          <span class="pkg-check" aria-hidden="true"></span>
+        </span>
+        <span class="pkg-sub">결정이 필요한 해, 한 겹 더 깊이</span>
+        <span class="pkg-price"><span class="won">19,000</span><span class="unit">원</span></span>
+        <span class="pkg-for"><b>이런 분께</b>올해 옮길지, 벌일지, 정리할지 — 결정할 일이 있는 분</span>
+        <span class="pkg-feats">
+          <span class="feat"><span>라이트의 <b>8장 리포트 전체</b></span></span>
+          <span class="feat plus"><span><b>자미두수 제9장 교차 판독</b> — 다른 시선으로 한 번 더 확인</span></span>
+          <span class="feat plus"><span><b>맞춤 고민 2가지 심층 답변</b> — 내 사주에 대입해 풀어 드려요</span></span>
+          <span class="feat plus"><span><b>2027 월별 행동 캘린더</b> — 12개월, 언제 밀고 언제 쉴지</span></span>
+        </span>
+        <span class="pkg-cta">스탠다드로 신청하기</span>
+      </button>
+
+      <!-- 프리미엄 -->
+      <button type="button" class="pkg" role="radio" aria-checked="false" data-pkg="premium">
+        <span class="pkg-head">
+          <span class="pkg-name">프리미엄</span>
+          <span class="pkg-check" aria-hidden="true"></span>
+        </span>
+        <span class="pkg-sub">2인 · 올인원</span>
+        <span class="pkg-price"><span class="won">29,000</span><span class="unit">원</span></span>
+        <span class="pkg-for"><b>이런 분께</b>관계까지 함께 보고 싶거나, 고민이 세 가지 이상인 분</span>
+        <span class="pkg-feats">
+          <span class="feat"><span><b>스탠다드 전체</b> 포함</span></span>
+          <span class="feat plus"><span><b>2인 궁합 7장 리포트</b> (연인 · 부부 · 동업) <b>또는</b> 추가 고민 1건 심층 답변 — 둘 중 하나 선택</span></span>
+          <span class="feat"><span>두 사람의 2027년 흐름을 한 리포트에</span></span>
+        </span>
+        <span class="pkg-cta">프리미엄으로 신청하기</span>
+      </button>
+
+    </div>
+
+    <p class="pkg-foot">💡 태어난 시간이 없어도 라이트(8장)는 똑같이 받아요. 스탠다드·프리미엄에 포함된 자미두수는 태어난 시간이 있어야 계산돼요. 어떤 패키지든 카톡 링크 하나로 열리는 웹리포트이고, PDF로는 보내드리지 않아요.</p>
+  </section>
+
+  <!-- 신청서 -->
+  <section class="apply" id="apply" aria-labelledby="applyTitle">
+    <div class="form-card" id="form">
+      <div class="badge-row"><span class="badge-dot"></span><span class="badge-txt">자동 접수 신청서</span></div>
+      <h2 class="sec-title" id="applyTitle">내용을 적으면, 신청서 문구가 완성돼요</h2>
+      <p class="form-lead">아래 칸을 채우고 버튼을 누르면 카톡에 붙여넣을 신청서가 깔끔하게 정리되고, 입금 계좌와 오픈채팅 버튼이 바로 나타나요.</p>
+      <p class="priv">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5a3.2 3.2 0 0 0-3.2 3.2v1.8H4A1.3 1.3 0 0 0 2.7 7.8v5A1.3 1.3 0 0 0 4 14.1h8a1.3 1.3 0 0 0 1.3-1.3v-5A1.3 1.3 0 0 0 12 6.5h-.8V4.7A3.2 3.2 0 0 0 8 1.5zm-1.9 3.2a1.9 1.9 0 1 1 3.8 0v1.8H6.1V4.7z" fill="#84601F"/></svg>
+        <span>입력한 내용은 외부 서버로 보내지 않아요. 이 브라우저 안에서만 신청서 문구로 조립되고, 따로 저장하지도 않아요.</span>
+      </p>
+
+      <!-- 1 패키지 -->
+      <h3 class="group-head"><span class="gnum">1</span>패키지 선택</h3>
+      <div class="seg seg-3" id="pkgSeg" role="radiogroup" aria-label="패키지 선택">
+        <label><input type="radio" name="pkgForm" value="light"><span>라이트<small>4,900원</small></span></label>
+        <label><input type="radio" name="pkgForm" value="standard" checked><span>스탠다드<small>19,000원</small></span></label>
+        <label><input type="radio" name="pkgForm" value="premium"><span>프리미엄<small>29,000원</small></span></label>
+      </div>
+
+      <!-- 2 기본 정보 -->
+      <h3 class="group-head"><span class="gnum">2</span>기본 정보</h3>
+
+      <div class="field" id="fName">
+        <label for="name">호칭 <span class="req">필수</span></label>
+        <input type="text" id="name" data-label="호칭" maxlength="20" placeholder="리포트에서 불러 드릴 이름 (예: 보라 님)" autocomplete="off" enterkeyhint="next">
+      </div>
+
+      <div class="field" id="fBirth">
+        <span class="label" id="birthLabel">생년월일 <span class="req">필수</span></span>
+        <div class="seg seg-2" role="radiogroup" aria-label="양력 또는 음력">
+          <label><input type="radio" name="cal" value="양력" checked><span>양력</span></label>
+          <label><input type="radio" name="cal" value="음력"><span>음력</span></label>
+        </div>
+        <div class="birth-row">
+          <select id="bYear" aria-label="태어난 해"><option value="">년</option></select>
+          <select id="bMonth" aria-label="태어난 달"><option value="">월</option></select>
+          <select id="bDay" aria-label="태어난 날"><option value="">일</option></select>
+        </div>
+        <label class="chk" id="bLeapWrap" hidden><input type="checkbox" id="bLeap"> 윤달이에요</label>
+        <p class="hint">호적 생일이 아니라 <b>실제 태어난 날</b>로 적어 주세요. 음력·윤달은 1930~2035년까지 양력으로 바꿔 풀이해요.</p>
+      </div>
+
+      <div class="field" id="fTime">
+        <label for="bTime">태어난 시간 <span class="req">필수</span></label>
+        <select id="bTime" data-label="태어난 시간">
+          <option value="">선택해 주세요</option>
+          <option value="자시 (23:00~01:00)">자시 · 밤 11시 ~ 새벽 1시</option>
+          <option value="축시 (01:00~03:00)">축시 · 새벽 1시 ~ 3시</option>
+          <option value="인시 (03:00~05:00)">인시 · 새벽 3시 ~ 5시</option>
+          <option value="묘시 (05:00~07:00)">묘시 · 새벽 5시 ~ 7시</option>
+          <option value="진시 (07:00~09:00)">진시 · 아침 7시 ~ 9시</option>
+          <option value="사시 (09:00~11:00)">사시 · 오전 9시 ~ 11시</option>
+          <option value="오시 (11:00~13:00)">오시 · 오전 11시 ~ 오후 1시</option>
+          <option value="미시 (13:00~15:00)">미시 · 오후 1시 ~ 3시</option>
+          <option value="신시 (15:00~17:00)">신시 · 오후 3시 ~ 5시</option>
+          <option value="유시 (17:00~19:00)">유시 · 오후 5시 ~ 7시</option>
+          <option value="술시 (19:00~21:00)">술시 · 저녁 7시 ~ 9시</option>
+          <option value="해시 (21:00~23:00)">해시 · 밤 9시 ~ 11시</option>
+          <option value="모름">모름 (태어난 시간을 몰라요)</option>
+        </select>
+        <p class="hint">정확한 시각이 기억나지 않으면 가까운 시진을, 전혀 모르면 ‘모름’을 골라 주세요.</p>
+        <p class="hint warn" id="timeWarn" hidden>선택하신 패키지에는 자미두수 교차 판독이 들어 있어요. 태어난 시간이 ‘모름’이면 자미두수는 계산되지 않아요 — 신청서를 보내 주시면 채팅으로 진행 방법을 안내드릴게요.</p>
+      </div>
+
+      <div class="field" id="fGender">
+        <span class="label">성별 <span class="req">필수</span></span>
+        <div class="seg seg-2" role="radiogroup" aria-label="성별">
+          <label><input type="radio" name="gender" value="여성"><span>여성</span></label>
+          <label><input type="radio" name="gender" value="남성"><span>남성</span></label>
+        </div>
+      </div>
+
+      <!-- 3 고민 -->
+      <h3 class="group-head"><span class="gnum">3</span>핵심 고민</h3>
+
+      <div class="field" id="fQ1">
+        <label for="q1" id="q1Label">고민 1 <span class="req">필수</span></label>
+        <textarea id="q1" data-label="고민 1" rows="2" maxlength="240" placeholder="예) 3월에 가게를 옮겨도 될까요?"></textarea>
+      </div>
+      <div class="field" id="fQ2">
+        <label for="q2" id="q2Label">고민 2 <span class="req">필수</span></label>
+        <textarea id="q2" data-label="고민 2" rows="2" maxlength="240" placeholder="예) 올해 돈이 모이는 달은 언제인가요?"></textarea>
+      </div>
+      <p class="hint" id="qHelp"></p>
+
+      <div class="premium-box" id="premiumBox" hidden>
+        <p class="group-sub">프리미엄 추가 선택 <span class="req">필수</span> <em>둘 중 하나를 골라 주세요</em></p>
+        <div class="seg seg-2" id="fPrem" role="radiogroup" aria-label="프리미엄 추가 선택">
+          <label><input type="radio" name="prem" value="궁합"><span>2인 궁합 7장<small>연인·부부·동업</small></span></label>
+          <label><input type="radio" name="prem" value="고민"><span>추가 고민 1건<small>고민 3 심층 답변</small></span></label>
+        </div>
+
+        <!-- 궁합 상대 -->
+        <div class="subbox" id="premGung" hidden>
+          <p class="subbox-title">함께 볼 상대분 정보</p>
+          <div class="field" id="fPName">
+            <label for="pName">상대 호칭 <span class="req">필수</span></label>
+            <input type="text" id="pName" data-label="상대 호칭" maxlength="20" placeholder="예) 남편, 지우, 동업자" autocomplete="off">
+          </div>
+          <div class="field" id="fPBirth">
+            <span class="label">상대 생년월일 <span class="req">필수</span></span>
+            <div class="seg seg-2" role="radiogroup" aria-label="상대 양력 또는 음력">
+              <label><input type="radio" name="pCal" value="양력" checked><span>양력</span></label>
+              <label><input type="radio" name="pCal" value="음력"><span>음력</span></label>
+            </div>
+            <div class="birth-row">
+              <select id="pYear" aria-label="상대 태어난 해"><option value="">년</option></select>
+              <select id="pMonth" aria-label="상대 태어난 달"><option value="">월</option></select>
+              <select id="pDay" aria-label="상대 태어난 날"><option value="">일</option></select>
+            </div>
+            <label class="chk" id="pLeapWrap" hidden><input type="checkbox" id="pLeap"> 윤달이에요</label>
+          </div>
+          <div class="field" id="fPTime">
+            <label for="pTime">상대 태어난 시간 <span class="req">필수</span></label>
+            <select id="pTime" data-label="상대 태어난 시간">
+              <option value="">선택해 주세요</option>
+              <option value="자시 (23:00~01:00)">자시 · 밤 11시 ~ 새벽 1시</option>
+              <option value="축시 (01:00~03:00)">축시 · 새벽 1시 ~ 3시</option>
+              <option value="인시 (03:00~05:00)">인시 · 새벽 3시 ~ 5시</option>
+              <option value="묘시 (05:00~07:00)">묘시 · 새벽 5시 ~ 7시</option>
+              <option value="진시 (07:00~09:00)">진시 · 아침 7시 ~ 9시</option>
+              <option value="사시 (09:00~11:00)">사시 · 오전 9시 ~ 11시</option>
+              <option value="오시 (11:00~13:00)">오시 · 오전 11시 ~ 오후 1시</option>
+              <option value="미시 (13:00~15:00)">미시 · 오후 1시 ~ 3시</option>
+              <option value="신시 (15:00~17:00)">신시 · 오후 3시 ~ 5시</option>
+              <option value="유시 (17:00~19:00)">유시 · 오후 5시 ~ 7시</option>
+              <option value="술시 (19:00~21:00)">술시 · 저녁 7시 ~ 9시</option>
+              <option value="해시 (21:00~23:00)">해시 · 밤 9시 ~ 11시</option>
+              <option value="모름">모름 (태어난 시간을 몰라요)</option>
+            </select>
+          </div>
+          <div class="field" id="fPGender">
+            <span class="label">상대 성별 <span class="req">필수</span></span>
+            <div class="seg seg-2" role="radiogroup" aria-label="상대 성별">
+              <label><input type="radio" name="pGender" value="여성"><span>여성</span></label>
+              <label><input type="radio" name="pGender" value="남성"><span>남성</span></label>
+            </div>
+          </div>
+          <div class="field" id="fPRel">
+            <label for="pRel">어떤 관계인가요 <span class="req">필수</span></label>
+            <select id="pRel" data-label="관계">
+              <option value="">선택해 주세요</option>
+              <option value="연인">연인</option>
+              <option value="부부">부부</option>
+              <option value="동업">동업</option>
+              <option value="가족">가족</option>
+              <option value="기타">기타</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 추가 고민 -->
+        <div class="subbox" id="premQ3Wrap" hidden>
+          <div class="field" id="fQ3">
+            <label for="q3">고민 3 <span class="req">필수</span></label>
+            <textarea id="q3" data-label="고민 3" rows="2" maxlength="240" placeholder="예) 올해 건강에서 조심할 부분이 있을까요?"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 입금·연락처 -->
+      <h3 class="group-head"><span class="gnum">4</span>입금 · 연락처</h3>
+
+      <div class="field" id="fPayer">
+        <label for="payer">입금자명 <span class="req">필수</span></label>
+        <input type="text" id="payer" data-label="입금자명" maxlength="20" placeholder="은행 앱에 표시되는 이름" autocomplete="off">
+        <p class="hint">입금자명이 신청서와 같아야 확인이 빨라요. 다르면 채팅으로 한 줄만 알려 주세요.</p>
+      </div>
+
+      <div class="field" id="fContact">
+        <label for="contact">연락 받을 카톡 · 당근 닉네임 <span class="req">필수</span></label>
+        <input type="text" id="contact" data-label="카톡·당근 닉네임" maxlength="40" placeholder="예) 카톡 아이디 또는 당근 닉네임" autocomplete="off" enterkeyhint="done">
+        <p class="hint">리포트 링크를 보내드릴 곳이에요. 오픈채팅에 알려 주시면 더 빨라요.</p>
+      </div>
+
+      <p class="form-err" id="formErr" role="alert" hidden></p>
+
+      <button type="button" class="btn-primary" id="copyBtn">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6.5" y="6.5" width="10" height="11" rx="2" fill="none" stroke="#E3C17D" stroke-width="1.7"/><path d="M13.5 4.2V3.9a1.9 1.9 0 0 0-1.9-1.9H5.4a1.9 1.9 0 0 0-1.9 1.9v8.6a1.9 1.9 0 0 0 1.9 1.9h.3" fill="none" stroke="#E3C17D" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>신청서 문구 자동 복사 &amp; 카톡으로 보내기</span>
+      </button>
+      <p class="form-note">버튼을 누르면 신청서 복사 → 계좌 · 오픈채팅 안내가 이어서 나타나요.</p>
+
+      <!-- 결과 -->
+      <div class="result" id="result" hidden aria-live="polite">
+        <p class="res-title"><span class="ok" aria-hidden="true">✓</span>신청서가 완성됐어요</p>
+        <p class="res-msg" id="copyMsg"></p>
+        <pre class="sheet" id="sheet" tabindex="0" aria-label="완성된 신청서 문구"></pre>
+        <div class="res-actions">
+          <button type="button" class="btn-ghost" id="reCopy">신청서 다시 복사</button>
+          <button type="button" class="btn-ghost" id="resetBtn">내용 지우기</button>
+        </div>
+        <ol class="steps-mini">
+          <li><i>1</i><span>복사한 신청서를 오픈채팅에 붙여넣고 보내요.</span></li>
+          <li><i>2</i><span>아래 계좌로 입금해요.</span></li>
+          <li><i>3</i><span>입금 확인 후 최대 3시간 안에 카톡으로 리포트 링크를 보내드려요.</span></li>
+        </ol>
+        <div class="acct">
+          <div>
+            <small>입금 계좌 · 카카오뱅크</small>
+            <span class="num">3333028958460</span>
+            <span class="own">예금주 김보라</span>
+          </div>
+          <button type="button" id="copyAcct">계좌 복사</button>
+        </div>
+        <a class="btn-kakao" href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.6c-4.4 0-7.9 2.9-7.9 6.5 0 2.3 1.5 4.3 3.7 5.5-.2.8-.7 2.2-.8 2.5 0 .3.1.4.3.3.3-.2 2-1.4 2.9-2 .6.1 1.2.1 1.8.1 4.4 0 7.9-2.9 7.9-6.5S14.4 2.6 10 2.6z" fill="#3B1E1E"/></svg>
+          카카오톡 오픈채팅 열기
+        </a>
+        <p class="res-foot">오픈채팅에서 신청서를 보내고 입금까지 마치면 접수가 끝나요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" aria-labelledby="faqTitle">
+    <h2 class="sec-title" id="faqTitle">자주 묻는 질문</h2>
+
+    <details>
+      <summary>태어난 시간을 몰라도 되나요?</summary>
+      <p class="a">네. 라이트(8장)는 태어난 시간이 없어도 똑같이 받아요. 태어난 시간이 꼭 있어야 계산되는 건 자미두수 제9장뿐이라, 스탠다드·프리미엄에서 시간을 ‘모름’으로 골라 주시면 채팅으로 진행 방법을 함께 안내드려요.</p>
+    </details>
+    <details>
+      <summary>음력이나 윤달 생일도 되나요?</summary>
+      <p class="a">네. 1930~2035년 음력은 평달·윤달 모두 양력으로 바꿔서 풀이해요. 신청서에서 ‘음력’을 고르고, 윤달이면 ‘윤달이에요’에 표시해 주세요.</p>
+    </details>
+    <details>
+      <summary>방문·전화 상담도 하나요?</summary>
+      <p class="a">아니요. 전국 어디서나 100% 비대면 채팅으로만 진행해요. 전화·방문 상담은 하지 않고, 리포트는 카톡 링크로 받아 휴대폰에서 바로 열어 보세요.</p>
+    </details>
+    <details>
+      <summary>리포트는 어떤 형태로 받나요?</summary>
+      <p class="a">카톡으로 링크를 보내드려요. 링크를 누르면 모바일 웹리포트가 바로 열리고, PDF 파일은 따로 보내드리지 않아요. 링크는 기간 제한 없이 다시 볼 수 있어요.</p>
+    </details>
+    <details>
+      <summary>2인 궁합은 누구와 볼 수 있나요?</summary>
+      <p class="a">연인·부부·동업 모두 가능해요. 두 사람의 2027년 흐름을 7장에 함께 담아 드려요. 프리미엄 패키지에서 ‘2인 궁합 7장’을 고르시면 돼요.</p>
+    </details>
+    <details>
+      <summary>입금 전에 궁금한 점이 있어요.</summary>
+      <p class="a">채팅으로 편하게 물어보세요. 리포트 예시 화면을 먼저 보여드리고, 궁금한 점을 다 풀어드린 뒤에 정하셔도 돼요. <a href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">카카오톡 오픈채팅 열기</a></p>
+    </details>
+    <details>
+      <summary>어떤 결제 수단이 있나요?</summary>
+      <p class="a">카카오뱅크 계좌이체로 받아요. 신청서에 적어 주신 입금자명과 입금 내역이 같아야 확인이 빨라요.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="f-brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <defs><mask id="bm2"><circle cx="15" cy="17.5" r="11" fill="#fff"/><circle cx="22" cy="12.5" r="9.6" fill="#000"/></mask></defs>
+      <circle cx="15" cy="17.5" r="11" fill="#1F2A44" mask="url(#bm2)"/>
+      <circle cx="25.5" cy="7" r="1.7" fill="#C9A45C"/>
+    </svg>
+    달빛사주
+  </span>
+  <p>2027 정미년 · 100% 비대면 웹리포트<br>문의 · 신청: <a href="https://open.kakao.com/o/s0Se2a2i" target="_blank" rel="noopener">카카오톡 오픈채팅</a></p>
+  <p>이 페이지는 신청서 작성을 돕는 안내 페이지예요.<br>여기서 적은 내용은 외부 서버로 보내지지 않아요.</p>
+</footer>
+
+<!-- 하단 고정 바 -->
+<div class="sticky" id="sticky">
+  <div class="s-l">
+    <span class="s-label">선택한 패키지</span>
+    <strong id="ctaPkg">스탠다드 · 19,000원</strong>
+  </div>
+  <button type="button" id="ctaBtn">신청서 쓰기</button>
+</div>
+
+<noscript>
+  <p style="max-width:432px;margin:16px auto;padding:12px 16px;font-size:13.5px;color:#84601F;text-align:center">신청서 자동 정리는 자바스크립트가 켜져 있을 때 동작해요. 꺼져 있다면 카카오톡 오픈채팅으로 신청해 주세요.</p>
+</noscript>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){ return document.getElementById(id); };
+  var PKG = {
+    light:    { name:'라이트',   price:'4,900원' },
+    standard: { name:'스탠다드', price:'19,000원' },
+    premium:  { name:'프리미엄', price:'29,000원' }
+  };
+  var ACCT_NUM = '3333028958460';
+  var KAKAO_URL = 'https://open.kakao.com/o/s0Se2a2i';
+  var pkg = 'standard';
+  var forms = null;
+
+  function segVal(name){
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : '';
+  }
+  function val(id){
+    var el = $(id);
+    return el ? String(el.value || '').replace(/\s+/g, ' ').trim() : '';
+  }
+  function multival(id){
+    var el = $(id);
+    return el ? String(el.value || '').replace(/[ \t]*\n[\s]*/g, ' ').replace(/\s+/g, ' ').trim() : '';
+  }
+
+  /* ---------- 생년월일 선택 칸 ---------- */
+  function yearOpts(){
+    var h = '<option value="">년</option>';
+    for (var y = 2015; y >= 1930; y--) h += '<option value="' + y + '">' + y + '년</option>';
+    return h;
+  }
+  function monthOpts(){
+    var h = '<option value="">월</option>';
+    for (var m = 1; m <= 12; m++) h += '<option value="' + m + '">' + m + '월</option>';
+    return h;
+  }
+  function fillDays(px){
+    var yEl = $(px + 'Year'), mEl = $(px + 'Month'), dEl = $(px + 'Day');
+    var lunar = (px === 'b' ? segVal('cal') : segVal('pCal')) === '음력';
+    var max = 31;
+    if (lunar) {
+      max = 30;
+    } else if (mEl.value) {
+      var y = parseInt(yEl.value, 10) || 2024;
+      var m = parseInt(mEl.value, 10);
+      max = new Date(y, m, 0).getDate();
+    }
+    var prev = dEl.value;
+    var h = '<option value="">일</option>';
+    for (var d = 1; d <= max; d++) h += '<option value="' + d + '">' + d + '일</option>';
+    dEl.innerHTML = h;
+    if (prev && parseInt(prev, 10) <= max) dEl.value = prev;
+  }
+  function initBirth(){
+    ['bYear', 'pYear'].forEach(function(id){ $(id).innerHTML = yearOpts(); });
+    ['bMonth', 'pMonth'].forEach(function(id){ $(id).innerHTML = monthOpts(); });
+    fillDays('b'); fillDays('p');
+
+    ['bYear', 'bMonth'].forEach(function(id){ $(id).addEventListener('change', function(){ fillDays('b'); }); });
+    ['pYear', 'pMonth'].forEach(function(id){ $(id).addEventListener('change', function(){ fillDays('p'); }); });
+
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="cal"]'), function(r){
+      r.addEventListener('change', function(){
+        var lunar = segVal('cal') === '음력';
+        $('bLeapWrap').hidden = !lunar;
+        if (!lunar) $('bLeap').checked = false;
+        fillDays('b');
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="pCal"]'), function(r){
+      r.addEventListener('change', function(){
+        var lunar = segVal('pCal') === '음력';
+        $('pLeapWrap').hidden = !lunar;
+        if (!lunar) $('pLeap').checked = false;
+        fillDays('p');
+      });
+    });
+  }
+
+  /* ---------- 패키지 상태 ---------- */
+  function updateTimeWarn(){
+    var need = (pkg === 'standard' || pkg === 'premium');
+    $('timeWarn').hidden = !(need && $('bTime').value === '모름');
+  }
+  function updatePkgUI(){
+    var p = PKG[pkg];
+    $('ctaPkg').textContent = p.name + ' · ' + p.price;
+    var light = pkg === 'light';
+
+    $('q1Label').innerHTML = light ? '핵심 고민 한 줄 <span class="opt">선택</span>' : '고민 1 <span class="req">필수</span>';
+    $('fQ2').hidden = light;
+    $('q1').placeholder = light ? '예) 올해 이직해도 될까요?' : '예) 3월에 가게를 옮겨도 될까요?';
+    $('qHelp').textContent = light
+      ? '한 줄이면 충분해요. 비워 두셔도 8장 리포트는 그대로 만들어 드려요.'
+      : '두 가지 고민을 각각 한두 줄로 적어 주세요. 내 사주에 맞춰 깊이 풀어 드리고, 월별 행동 캘린더에 언제 움직일지 담아 드려요.';
+
+    $('premiumBox').hidden = pkg !== 'premium';
+    if (pkg === 'premium') {
+      var v = segVal('prem');
+      $('premGung').hidden = v !== '궁합';
+      $('premQ3Wrap').hidden = v !== '고민';
+    } else {
+      $('premGung').hidden = true;
+      $('premQ3Wrap').hidden = true;
+    }
+    updateTimeWarn();
+  }
+  function setPkg(v){
+    if (!PKG[v]) return;
+    pkg = v;
+    Array.prototype.forEach.call(document.querySelectorAll('.pkg'), function(el){
+      var on = el.getAttribute('data-pkg') === v;
+      el.classList.toggle('is-on', on);
+      el.setAttribute('aria-checked', on ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="pkgForm"]'), function(r){
+      r.checked = (r.value === v);
+    });
+    var res = $('result');
+    if (res) res.hidden = true;
+    updatePkgUI();
+  }
+
+  /* ---------- 신청서 조립 ---------- */
+  var LABELS = {
+    name: '호칭', cal: '생년월일', birth: '생년월일', bTime: '태어난 시간', gender: '성별',
+    q1: '고민 1', q2: '고민 2', prem: '프리미엄 추가 선택', pName: '상대 호칭',
+    pBirth: '상대 생년월일', pTime: '상대 태어난 시간', pGender: '상대 성별', pRel: '관계',
+    q3: '고민 3', payer: '입금자명', contact: '카톡·당근 닉네임'
+  };
+
+  function birthLine(px){
+    var y = $(px + 'Year').value, m = $(px + 'Month').value, d = $(px + 'Day').value;
+    var cal = (px === 'b') ? segVal('cal') : segVal('pCal');
+    var leapEl = $(px + 'Leap');
+    var leap = (cal === '음력' && leapEl.checked) ? ', 윤달' : '';
+    return y + '년 ' + m + '월 ' + d + '일 (' + cal + leap + ')';
+  }
+
+  function validate(){
+    var bad = [];
+    var add = function(el, label, isBox){
+      if (bad.some(function(b){ return b.el === el; })) return;
+      bad.push({ el: el, label: label, box: !!isBox });
+    };
+    var need = function(el, label){
+      if (!String(el.value || '').trim()) add(el, label, false);
+    };
+
+    need($('name'), LABELS.name);
+    if (!($('bYear').value && $('bMonth').value && $('bDay').value)) add($('fBirth'), LABELS.birth, true);
+    need($('bTime'), LABELS.bTime);
+    if (!segVal('gender')) add($('fGender'), LABELS.gender, true);
+
+    if (pkg === 'light') {
+      /* 고민 한 줄은 선택 */
+    } else {
+      need($('q1'), LABELS.q1);
+      need($('q2'), LABELS.q2);
+    }
+
+    if (pkg === 'premium') {
+      var v = segVal('prem');
+      if (!v) add($('fPrem'), LABELS.prem, true);
+      if (v === '궁합') {
+        need($('pName'), LABELS.pName);
+        if (!($('pYear').value && $('pMonth').value && $('pDay').value)) add($('fPBirth'), LABELS.pBirth, true);
+        need($('pTime'), LABELS.pTime);
+        if (!segVal('pGender')) add($('fPGender'), LABELS.pGender, true);
+        need($('pRel'), LABELS.pRel);
+      }
+      if (v === '고민') need($('q3'), LABELS.q3);
+    }
+
+    need($('payer'), LABELS.payer);
+    need($('contact'), LABELS.contact);
+    return bad;
+  }
+
+  function buildSheet(){
+    var p = PKG[pkg];
+    var L = [];
+    L.push('달빛사주 2027 신청서');
+    L.push('');
+    L.push('[신청 패키지] ' + p.name + ' · ' + p.price);
+    L.push('');
+    L.push('[기본 정보]');
+    L.push('- 호칭: ' + val('name'));
+    L.push('- 생년월일: ' + birthLine('b'));
+    L.push('- 태어난 시간: ' + val('bTime'));
+    L.push('- 성별: ' + segVal('gender'));
+    L.push('');
+    L.push('[고민]');
+    if (pkg === 'light') {
+      L.push('- 고민: ' + (multival('q1') || '없음'));
+    } else {
+      L.push('- 고민 1: ' + multival('q1'));
+      L.push('- 고민 2: ' + multival('q2'));
+      if (pkg === 'premium') {
+        L.push('');
+        if (segVal('prem') === '궁합') {
+          L.push('[프리미엄 추가 선택] 2인 궁합 7장 리포트');
+          L.push('- 상대 호칭: ' + val('pName'));
+          L.push('- 상대 생년월일: ' + birthLine('p'));
+          L.push('- 상대 태어난 시간: ' + val('pTime'));
+          L.push('- 상대 성별: ' + segVal('pGender'));
+          L.push('- 관계: ' + val('pRel'));
+        } else {
+          L.push('[프리미엄 추가 선택] 추가 고민 1건 심층 답변');
+          L.push('- 고민 3: ' + multival('q3'));
+        }
+      }
+    }
+    L.push('');
+    L.push('[입금·연락처]');
+    L.push('- 입금자명: ' + val('payer'));
+    L.push('- 카톡·당근 닉네임: ' + val('contact'));
+    L.push('');
+    L.push('입금 계좌: 카카오뱅크 ' + ACCT_NUM + ' 김보라');
+    return L.join('\n');
+  }
+
+  /* ---------- 클립보드 ---------- */
+  function legacyCopy(text){
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '-9999px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+    return ok;
+  }
+  function copyText(text){
+    return new Promise(function(resolve){
+      var done = function(ok){ resolve(ok); };
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(legacyCopy(text)); });
+        } else {
+          done(legacyCopy(text));
+        }
+      } catch (e) {
+        done(legacyCopy(text));
+      }
+    });
+  }
+
+  /* ---------- 오류 표시 ---------- */
+  function clearErrs(){
+    Array.prototype.forEach.call(document.querySelectorAll('.is-err'), function(el){ el.classList.remove('is-err'); });
+    $('formErr').hidden = true;
+    $('formErr').textContent = '';
+  }
+  function showErrs(bad){
+    clearErrs();
+    var labels = [];
+    bad.forEach(function(b){
+      if (b.box) b.el.classList.add('is-err');
+      else {
+        var f = b.el.closest('.field');
+        if (f) f.classList.add('is-err');
+        var seg = b.el.closest('.seg');
+        if (seg) seg.classList.add('is-err');
+      }
+      if (labels.indexOf(b.label) === -1) labels.push(b.label);
+    });
+    $('formErr').textContent = '아직 비어 있는 칸이 있어요 — ' + labels.join(', ');
+    $('formErr').hidden = false;
+    var first = bad[0];
+    var target = first.box ? first.el : (first.el.closest('.field') || first.el);
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (!first.box && first.el.focus) {
+      setTimeout(function(){ try { first.el.focus({ preventScroll: true }); } catch (e) { first.el.focus(); } }, 320);
+    }
+  }
+
+  /* ---------- 복사 버튼 ---------- */
+  function setCopyMsg(ok){
+    var m = $('copyMsg');
+    if (ok) {
+      m.innerHTML = '<b>신청서 문구를 복사했어요.</b> 카카오톡 오픈채팅을 열어 붙여넣고 보내 주세요.';
+    } else {
+      m.innerHTML = '<b>자동 복사가 잘 안 됐어요.</b> 아래 신청서를 길게 눌러 전체 선택한 뒤 복사해 주세요.';
+    }
+  }
+  function runCopy(){
+    var bad = validate();
+    if (bad.length) { $('result').hidden = true; showErrs(bad); return; }
+    clearErrs();
+    var text = buildSheet();
+    $('sheet').textContent = text;
+    $('result').hidden = false;
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    copyText(text).then(function(ok){
+      setCopyMsg(ok);
+      $('result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  function resetAll(){
+    Array.prototype.forEach.call(document.querySelectorAll('#form input[type="text"], #form textarea'), function(el){ el.value = ''; });
+    Array.prototype.forEach.call(document.querySelectorAll('#form select'), function(el){ el.selectedIndex = 0; });
+    Array.prototype.forEach.call(document.querySelectorAll('#form input[type="checkbox"]'), function(el){ el.checked = false; });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="cal"]'), function(r){ r.checked = (r.value === '양력'); });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="pCal"]'), function(r){ r.checked = (r.value === '양력'); });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="gender"], input[name="pGender"], input[name="prem"]'), function(r){ r.checked = false; });
+    $('bLeapWrap').hidden = true;
+    $('pLeapWrap').hidden = true;
+    fillDays('b'); fillDays('p');
+    clearErrs();
+    $('result').hidden = true;
+    setPkg('standard');
+    $('apply').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ---------- 초기화 ---------- */
+  document.addEventListener('DOMContentLoaded', function(){
+    forms = document.getElementById('form');
+    initBirth();
+
+    Array.prototype.forEach.call(document.querySelectorAll('.pkg'), function(el){
+      el.addEventListener('click', function(){
+        setPkg(el.getAttribute('data-pkg'));
+        $('apply').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="pkgForm"]'), function(r){
+      r.addEventListener('change', function(){ if (r.checked) setPkg(r.value); });
+    });
+    $('bTime').addEventListener('change', updateTimeWarn);
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="prem"]'), function(r){
+      r.addEventListener('change', function(){
+        var v = segVal('prem');
+        $('premGung').hidden = v !== '궁합';
+        $('premQ3Wrap').hidden = v !== '고민';
+      });
+    });
+
+    $('copyBtn').addEventListener('click', runCopy);
+    $('reCopy').addEventListener('click', function(){
+      copyText($('sheet').textContent).then(setCopyMsg);
+    });
+    $('resetBtn').addEventListener('click', resetAll);
+    $('copyAcct').addEventListener('click', function(){
+      var btn = $('copyAcct');
+      copyText(ACCT_NUM).then(function(ok){
+        btn.textContent = ok ? '복사됨 ✓' : '직접 복사';
+        setTimeout(function(){ btn.textContent = '계좌 복사'; }, 1800);
+      });
+    });
+
+    forms.addEventListener('input', function(e){
+      var f = e.target.closest ? e.target.closest('.field') : null;
+      if (f) f.classList.remove('is-err');
+      if (!$('result').hidden) $('result').hidden = true;
+    });
+    forms.addEventListener('change', function(e){
+      var f = e.target.closest ? e.target.closest('.field') : null;
+      if (f) f.classList.remove('is-err');
+      if (!$('result').hidden) $('result').hidden = true;
+    });
+
+    $('ctaBtn').addEventListener('click', function(){
+      $('apply').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    /* 하단 바: 신청서가 화면에 들어오면 숨김 */
+    if ('IntersectionObserver' in window) {
+      var sticky = $('sticky');
+      var io = new IntersectionObserver(function(entries){
+        sticky.classList.toggle('hide', entries[0].isIntersecting);
+      }, { rootMargin: '0px 0px -72% 0px', threshold: 0 });
+      io.observe($('apply'));
+    }
+
+    setPkg('standard');
+  });
+})();
+</script>
+</body>
+</html>
